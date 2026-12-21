@@ -1,125 +1,148 @@
-# Product Thinking Skills
+# ![Product Thinking Skills](assets/order-41.png)
 
-An open-source toolkit for independent builders and small product teams making real product decisions with AI agents. Evaluate an idea before investing, inspect how users complete a task, review an AI feature, diagnose growth, or decide what to charge.
+**The app says Pine St. The shipping label says Oak St.**<br>
+You have one afternoon. Would you still redesign the address button?
 
-The skills distill lessons from a product research capstone into task-specific methods. Bring your idea, product, user records or proposal to get a grounded assessment, a prioritized next action, and a way to verify it. The toolkit is experimental and improves through real product use and feedback.
+Product Thinking Skills is a set of **nine open-source skills for AI agents**. If you build products solo or on a small team, use them to decide what to build, fix, or charge for. One messy support ticket is enough to start.
 
-## Choose what you need to decide
-
-| What are you working on? | Skill | What you get |
-|---|---|---|
-| Is this idea worth my next week? | [Idea Evaluation](skills/product-opportunity/SKILL.md) | What existing options already solve, where value remains, and what to build, test or set aside |
-| Where do users get stuck or leave with the wrong result? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | What worked, where the task broke down, what to fix or test first and how to verify it |
-| What can users safely hand over to AI? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | What AI improves over today's workflow, what needs review and how to test the release decision |
-| Should I spend the next week on acquisition, activation or repeat use? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | A check on the reported drop, who had a chance to return and where to spend next |
-| What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | A quote to test with a buyer or a rollout decision based on purchases, renewals and costs |
-
-Additional specialist skills can be used directly when you have a more specific question.
-
-| What are you working on? | Skill | What you get |
-|---|---|---|
-| Should this be an app, plugin, embedded feature, or API? | [Product Scope & Integration](skills/product-boundary/SKILL.md) | What to own, what stays with the host and a handoff test for the biggest dependency |
-| How does work happen in an unfamiliar domain? | [Domain Mapping](skills/domain-mapping/SKILL.md) | One case traced through the people and records involved, with questions for the next field visit |
-| Does this data really support the claim? | [Evidence Audit](skills/product-evidence-audit/SKILL.md) | A reproducible check, wording you can use and which decisions still hold |
-
-Unsure which question to start with? Invoke [Product Thinking](skills/product-thinking/SKILL.md) with the options on the table and how much time you have. It starts the analysis for you. Each skill can be used independently with your own context, materials and available tools.
+[Install](#install) · [Try order #41](#try-order-41) · [Choose a skill](#choose-a-skill) · [中文](#中文)
 
 ## Install
 
-In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs), install the toolkit from the default branch:
+Install all nine skills with the [Skills CLI](https://www.skills.sh/docs).
 
 ```sh
 npx skills add irisli0926/product-opportunity --skill '*'
 ```
 
-Or install just the skill you need. For Idea Evaluation, run
+<details>
+<summary>Install one skill or copy the files manually</summary>
 
-```sh
-npx skills add irisli0926/product-opportunity --skill product-opportunity
-```
-
-For Product Journey Audit, run
+For the example below, install Product Journey Audit on its own.
 
 ```sh
 npx skills add irisli0926/product-opportunity --skill workflow-diagnosis
 ```
 
-For AI Feature Evaluation, run
+For any other skill, replace `workflow-diagnosis` with its name from the [table](#choose-a-skill), leaving off the `$`.
 
-```sh
-npx skills add irisli0926/product-opportunity --skill ai-product-evaluation
-```
+To install manually, copy the folders you want from [skills/](skills/) into your agent’s skills directory (e.g. `~/.codex/skills/`). Restart the agent if needed.
 
-To use the skills from your local checkout, copy the desired folders under [skills/](skills/) into your agent's skills directory (for example, `~/.codex/skills/`). Restart your agent if needed to refresh the available skills.
+</details>
 
-## Try it on your actual product
+## Try order #41
 
-In Codex, invoke a skill with its `$skill-name`. In other agents, ask to use the corresponding skill.
+Paste this fictional case into Codex. In another compatible agent, ask for Product Journey Audit by name.
 
 ```text
-$product-opportunity I have one weekend. My script already resizes icons.
-Should I improve it for myself or turn it into a paid asset tool?
-Here are the project requirements and the latest export. Check what's missing.
+$workflow-diagnosis
+Three customers on mobile tried to
+change a delivery address.
+
+One tapped a read-only label.
+One tried after the parcel shipped.
+One changed their profile and thought
+that would update the order.
+
+We allow edits before dispatch.
+I can ship one fix this afternoon.
+Should I make the address tappable?
+Give me a task to test first.
 ```
+
+Once you get an answer, add what the packing team found.
 
 ```text
-$workflow-diagnosis Here's my prototype and a sample project. A designer
-needs to replace one icon and hand the updated set to a developer.
-Try it on a copy. What should I fix first and how can I tell it's fixed?
+Two orders are awaiting dispatch.
+I showed a tester how to change
+order #41 from Oak St to Pine St.
+
+We reopened both orders.
+#41 shows Pine St. #42 shows Oak St.
+The new label for #41 says Oak St.
+
+What would you do first now?
 ```
 
-Only have a recording, screenshots or a support ticket? Ask for a preliminary
-audit and a task you can give a user. Try the [address change case](cases/toolkit.md#3-product-journey-audit--changing-a-dispatch-address).
+<details>
+<summary><strong>What I’d look for in the answer</strong></summary>
+
+The tester had help finding the button. We still don’t know whether someone could find it on their own. We do know that even a successful edit can send a parcel to the wrong house.
+
+**I’d trace order #41 from the saved address to the label printer first.** Check which address the label service received. That tells us which side of the handoff to investigate.
+
+For the retest, change only #41 on a test account. Reopen both orders and print fresh labels. The order and label should agree on Pine St for #41 and Oak St for #42. The account default should stay put, and dispatched orders should still block edits.
+
+[Read the full case](cases/toolkit.md#3-product-journey-audit--changing-a-dispatch-address)
+
+</details>
+
+## Choose a skill
+
+If two problems are competing for the same afternoon, start with [**Product Thinking**](skills/product-thinking/SKILL.md). It picks a starting point and works through the decision with you.
 
 ```text
-$ai-product-evaluation Our assistant drafts action items from meeting notes.
-Here are the notes, drafts and edits people made before sharing.
-Does it save work over our template? Can we let it post automatically?
+$product-thinking
+Fix permissions or add a paid plan?
+Of 20 testers, 12 said they’d pay.
+12 hit a permissions problem.
+We only have the totals. How much
+overlap can we count on?
 ```
 
-Have a tool trace or a saved file? Try the [spreadsheet update case](cases/toolkit.md#4-ai-feature-evaluation--spreadsheet-update)
-to see how new evidence changes a release decision.
+Have a specific question? Use the command under each skill’s name in Codex. The links go to the instructions.
 
-```text
-$product-growth-diagnosis Our weekly reporting tool shows 20% retention.
-Here are the export logs and notes from teams we followed up with.
-Should we buy ads or change onboarding? What would change your mind?
-```
+| Skill | What’s on your mind? |
+| --- | --- |
+| [Idea Evaluation](skills/product-opportunity/SKILL.md)<br>`$product-opportunity` | **My script works for me. Should I spend Saturday building checkout?**<br>Test whether someone else can use it without your help. |
+| [Product Journey Audit](skills/workflow-diagnosis/SKILL.md)<br>`$workflow-diagnosis` | **The app says “saved.” Did the change stick?**<br>Find the first mismatch and write a test for the fix. |
+| [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md)<br>`$ai-product-evaluation` | **The AI did it in seconds. Why am I still checking every cell?**<br>Count review time, compare with manual work, and decide what to automate. |
+| [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md)<br>`$product-growth-diagnosis` | **Retention is 20%. Should we redo onboarding?**<br>Check who needed the product again before picking a fix. |
+| [Pricing Review](skills/pricing-experiment/SKILL.md)<br>`$pricing-experiment` | **A studio needs 20 exports, once. What do I quote?**<br>Draft a one-off quote and see when a subscription wins. |
 
-```text
-$pricing-experiment A studio needs 20 exports for one project. We charge
-$15 a month for 25. Each export costs $0.40, support is $4 per order
-and fees are 4%. Draft a one-off quote. When would monthly be better?
-```
+### When you need to dig deeper
 
-Already running a test? Try [adding a bundle](cases/toolkit.md#7-pricing-review--capped-exports) or [diagnosing repeat use](cases/toolkit.md#6-growth-diagnosis--first-report-vs-repeat-use).
+| Skill | What’s on your mind? |
+| --- | --- |
+| [Product Scope & Integration](skills/product-boundary/SKILL.md)<br>`$product-boundary` | **Should our invoice parser live inside the accounting app?**<br>Decide who approves the invoice and test what happens on a retry. |
+| [Domain Mapping](skills/domain-mapping/SKILL.md)<br>`$domain-mapping` | **The warehouse swapped machines overnight. Who cleared it?**<br>Trace the paperwork and plan ten minutes with the night shift. |
+| [Evidence Audit](skills/product-evidence-audit/SKILL.md)<br>`$product-evidence-audit` | **Half loved it. Half won’t return. Same half?**<br>Check the overlap and write a headline you can defend. |
 
-For a more specific question, try one of these requests.
+### More cases to try
 
-- `$domain-mapping` I have ten minutes with the rental desk. Which records should I ask to see before designing dispatch software?
-- `$product-boundary` Our parser handles unusual invoices. Should we build a review app or send editable drafts to the accounting tool?
-- `$product-evidence-audit` The chart says satisfied testers won't return. Check the survey rows and give me a defensible headline.
-- `$product-thinking` We have half a day. Should we fix access or add a paid plan? Here are the tickets and survey totals.
+Pick one of the [nine practice cases](cases/toolkit.md). Give your agent the request and inputs, save the follow-up for round two, then [check its reasoning](cases/toolkit.md#review-after-the-run).
 
-A short description is enough for a preliminary assessment. Bring actual product access, task records, evidence, and constraints when possible; the agent can inspect them and carry out relevant reversible checks within your authorized scope. If you ask for scores, the skills distinguish the available evidence from unknown conditions and tie ratings to the decision.
-
-You can also try the [original Workbench opportunity case](cases/workbench.md) or [practice cases](cases/toolkit.md) to get familiar with the skills.
+- [The spreadsheet looks right.](cases/toolkit.md#4-ai-feature-evaluation--spreadsheet-update) Did the AI preserve the formula?
+- [The first-report success rate fell from 68% to 32%.](cases/toolkit.md#6-growth-diagnosis--first-report-vs-repeat-use) How did both channels hold steady?
+- [Ten more people bought the product.](cases/toolkit.md#7-pricing-review--capped-exports) Where did the money go?
 
 ## Share what happened
 
-[Report a real use or comparison](https://github.com/irisli0926/product-opportunity/issues/new?template=real-use.yml) in two or three sentences. We especially want to know:
+This started with my product research capstone and [a plan for a whole app](cases/workbench.md). Then I tried the idea on itself. How much of that app could someone get from the AI agent they already use?
 
-- Which product decision were you making?
-- What did the skill help you discover, change, or do next?
-- Would you use it again when you face a similar task? What could be improved?
+So here’s my first experiment. A folder of Markdown files.
 
-Public issues are optional. Share material you have permission to disclose. If you compare with your usual AI workflow, tell us what differed in quality, effort or the actual decision. Comparable results can also help us improve the skills.
+[Open a real-use issue](https://github.com/irisli0926/product-opportunity/issues/new?template=real-use.yml) and tell me what you were about to do, what you did instead, and whether you’d use the skill again. “My usual prompt got me there faster” is useful feedback too. Issues are public, so leave out private details.
 
 ## 中文
 
-Product Thinking Skills 是面向独立开发者和小型产品团队的开源 Agent Skills。你可以在有 idea 时评价立项机会，已有产品时检查用户旅程、分析 AI 能力是否值得交付、诊断增长问题，或研究怎么收费。领域研究、产品范围与集成、数据证据审查是可独立使用的专业能力。每次从你的真实任务与材料出发，形成有依据、可执行、可验证的下一步。
+**订单地址改成了松树街，刚打出来的面单上却还是橡树街。** 如果今天只能改一处，你还会先把「修改地址」的按钮做得更显眼吗？
 
-如果不确定调用哪项，可以先用 `$product-thinking` 描述你现在的产品困境。欢迎在真实产品决策后分享体验与建议。
+Product Thinking Skills 是给独立开发者和小团队用的九个开源 Agent Skills。你可以带着一张工单、一段录屏，或者几行问卷数据，和 AI 一起判断先做什么、依据是什么、怎么验证。
+
+[安装后](#install)，如果还拿不准该用哪个，直接在 Codex 里试试这句。
+
+```text
+$product-thinking
+我写了个脚本，自己用着挺顺手。
+两个朋友试过。一个得我帮忙改配置，
+另一个只用过一次，最近也没新项目。
+
+周末只剩一天，先接支付，
+还是再找个人从头试一遍？
+```
+
+也可以直接[按问题选技能](#choose-a-skill)，或拿[第 41 号订单](#try-order-41)试两轮，看看新线索会不会让 AI 改主意。
 
 ## License
 
