@@ -1,10 +1,10 @@
 ---
 name: product-evidence-audit
-description: Audit a product research claim, metric, chart, survey conclusion, market-sizing model, or recommendation against its original evidence. Use when a report may overstate findings, combine mismatched denominators or people, infer causation, or influence a consequential product decision.
+description: Verify whether product research, survey results, metrics, charts, market estimates or data actually support a conclusion or recommendation. Use to recompute a claim, investigate a suspicious inference, or correct a decision based on the original evidence.
 license: MIT
 ---
 
-# Product evidence audit
+# Evidence audit
 
 Find which claims survive inspection of the underlying evidence and which decisions need to change. Inspect the actual data and source records where possible.
 
@@ -27,6 +27,6 @@ Use reliable computational tools for row matching, aggregation, and arithmetic i
 
 ## Repair the decision
 
-For each consequential claim, give the strongest defensible wording, what the evidence leaves open, and the effect on the proposed decision. Check that narrative, chart, appendix and recommendation use the same corrected unit and scope. Preserve supported findings, shrink or withdraw unsupported inferences, and identify a discriminating observation if the uncertainty merits further work.
+For each consequential claim, report whether it is supported, needs qualification, is contradicted, or cannot be verified with available evidence. Give the strongest defensible wording, what the evidence leaves open, and the effect on the proposed decision. Check that narrative, chart, appendix and recommendation use the same corrected unit and scope. Preserve supported findings, shrink or withdraw unsupported inferences, and identify a discriminating observation if the uncertainty merits further work.
 
 When the user requests edits, update the affected claim and dependent conclusions in their authorized materials. Deliver a concise audit with traceable evidence and any unresolved source or data limitations.

@@ -1,39 +1,37 @@
 ---
 name: pricing-experiment
-description: Evaluate a product's pricing, packaging, paywall, subscription, usage allowance, or one-time offer and design a measurable test of actual buying behavior and incremental business value. Use when deciding whether to launch, add, replace, or change a paid option.
+description: Review how a product should charge, what paid packages to offer, or whether an existing price, usage limit, paywall or subscription should change. Use for initial pricing suggestions, offer comparisons and experiments in actual buying behavior and incremental contribution.
 license: MIT
 ---
 
-# Pricing experiment
+# Pricing review
 
-Help the builder decide which paid offer to test and how to assess its value using real choices and economics.
+Help the builder identify a suitable paid offer, assess what can be justified today, and choose how to validate it through actual buying behavior and economics.
 
-## Find the unmet buying condition
+## Understand the buying occasion
 
-Compare the proposed offer with the current offer, existing entitlements, and the user's credible free or paid alternatives. Use observed tasks to distinguish necessary capability and complexity from frequency and duration of demand. Consider budget, payer, access, and willingness to pay separately. One person may move between demand patterns over time.
+Identify the buyer, their task and triggering occasion. Separate task complexity and required capability from frequency and duration of use. Consider budget, payer, access, existing entitlements, free alternatives and willingness to pay separately. A user can move between demand situations.
 
-Trace a real purchase occasion through experiencing value, reaching a price or usage constraint, seeing the offer, accepting or leaving, and consuming the purchased service. Inspect the actual offer conditions when available. A complaint or blocked task establishes a possible need; stated willingness provides a hypothesis; completed purchases establish behavior under an offer. With participant-level records, cross-check whether those encountering the constraint are also the ones expressing purchase intent.
+Inspect current offers and value delivered where available. Trace experiencing useful value, reaching a price or usage constraint, seeing an offer, accepting or leaving, and using the purchase. With participant records, cross-check whether people reaching the constraint are also willing to buy. Report blocked tasks, stated intent and actual purchases separately.
 
-## Align the comparison with the decision
+## Review or propose an offer
 
-Name the smallest meaningful difference from the existing options. For an additional offer (e.g., a time-limited pass alongside a subscription), compare today's choices with today's choices plus the new offer. This estimates the incremental effect of the choice set. For a mechanism question (e.g., whether renewal terms influence purchase), compare matched offers differing in the intended condition. Identify any bundled differences and avoid attributing the effect to one feature when several conditions changed.
+For initial pricing, compare credible offers by their relevant outcomes, included allowances, unit, terms and real costs using current evidence where necessary. Choose one or a small number of candidate packages aligned to how the buyer needs the result (for example, periodic access, project delivery or usage). Give a provisional price or range when the available evidence supports it, explain its rationale and flag untested assumptions. Use a cost floor or break-even calculation when inputs permit; an alternative's list price is a reference point rather than proof of willingness to pay.
 
-For an early product with little traffic, a transparent real offer or bounded paid pilot may be more informative than an elaborate A/B design. Seek appropriate authorization before sending offers, changing live plans or taking payments.
+For an existing product, evaluate which task is under-served, whether the paid benefit is clear, the real purchase barrier, the offer terms and the potential economic result. If asked for scores, rate these observable conditions and mark purchase or economics unknown when evidence is missing.
 
-## Measure business and user outcomes
+## Design the buying test
 
-Consider incremental buyers, customers switching from an existing option, lost renewals or purchases, refunds, usage, and fulfillment/support costs. Specify the relevant eligible or exposed population, equivalent observation window, and assignment unit ahead of time. Include non-buyers in the revenue denominator.
+For an added offer, compare today's choice set with today's choices plus the new offer. For a replacement or mechanism question, compare appropriately matched terms. Identify bundled differences and the question each comparison can answer. For little traffic, prepare a transparent real offer or paid pilot; for enough traffic, design a controlled experiment with eligibility, assignment, exposure, observation window, primary outcome and justified decision or stopping conditions.
 
-For matched groups over a common window:
+Measure actual purchase or conversion for demand learning, and net contribution for a commercial rollout where applicable. Account for incremental buyers, switching from existing offers, renewals, refunds, usage and support costs. Over a matched window, use these calculations as relevant:
 
-- Net revenue per exposed user = (collected revenue less refunds and defined revenue adjustments) / exposed users.
-- Contribution per exposed user = (net revenue less associated variable service and acquisition costs) / exposed users.
-- Incremental contribution per exposure = treatment contribution per exposed user minus control contribution per exposed user. To estimate the total decision impact, multiply by the relevant incremental deployment population and subtract additional fixed implementation costs, accounting for differing segments and reach.
+- Net revenue per exposed user = (collected revenue less refunds and defined revenue adjustments) / all exposed users, including non-buyers.
+- Contribution per exposed user = (net revenue less associated variable costs) / all exposed users.
+- Incremental contribution per exposure = treatment contribution per exposure minus control contribution per exposure. Multiply by equivalent expected exposures and subtract additional fixed deployment costs to estimate total impact, allowing for segment or reach changes.
 
-Choose a window that captures the renewals and costs material to the decision. Make accounting conventions explicit. Compare experience and guardrail outcomes, such as unexpected renewal, refund, successful use, and support load. Use a sensitivity or break-even calculation where inputs can be bounded; identify unknown conversion, cost or renewal parameters instead of filling gaps with unsupported forecasts.
+Choose a window that captures material renewal and cost effects. Make accounting conventions explicit, compare user experience guardrails, and use sensitivity or break-even analysis for uncertain inputs. Prepare the test or offer within scope; actual customer outreach, live price changes and charges require authorization.
 
-For controlled experiments, specify eligibility, assignment, exposure measurement, sample or decision threshold justified by the available traffic, and stopping or extension conditions. Small-sample observations can inform further tests, especially when the economics are uncertain.
+## Deliver the pricing decision
 
-## Deliver the decision and offer
-
-Present the chosen buyer and buying occasion, difference from current choices, evidence and missing inputs, exact comparison and primary success measure. State how the result would change the offer or launch decision. If the strongest current offer already meets the need, consider retaining it and testing the unresolved condition first.
+Give the buyer and occasion, the recommended offer with rationale and unknowns, a useful comparator and the next validation step. Specify what success or failure would mean for launching, keeping or changing the offer. If a buyer or cost condition is still unknown, state how to learn it. Keep the depth proportional to the actual pricing question.

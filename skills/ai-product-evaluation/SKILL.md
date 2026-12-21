@@ -1,43 +1,36 @@
 ---
 name: ai-product-evaluation
-description: Evaluate a user-facing AI assistant, agent, automation, or tool integration through actual task execution, routing traces, artifact acceptance, and human effort. Use for comparing AI product paths, debugging tool adoption, assessing API or MCP product impact, or specifying AI capability acceptance tests.
+description: Evaluate whether an AI feature, assistant, agent or integration is valuable and reliable on its intended user task. Use to review a proposed AI capability, specify launch acceptance criteria, compare AI routes, or test tool selection, task execution, correction and final artifacts.
 license: MIT
 ---
 
-# AI product evaluation
+# AI feature evaluation
 
-Evaluate whether an AI-enabled path reliably produces the user's required outcome, and identify the mechanism that could improve it.
+Assess the user value and readiness of an AI-enabled capability. Ground the assessment in the results users need, the available alternative and the actual conditions of execution.
 
-## Define the task before comparing systems
+## Define the value and acceptance criteria
 
-Choose a real task with a common intent, starting material, hard constraints, and an acceptance check. Include a meaningful follow-up change when the result is expected to remain editable. Define required format, preserved content, and the destination where work must be usable. Use copies or test environments for reversible execution when needed.
+Identify the user, task, expected benefit of using AI, and what the current alternative achieves. Define a representative task, starting material, hard constraints and acceptance checks; include meaningful revisions, state preservation and downstream use where applicable. Identify how the user understands the feature's limits, invokes it, reviews or corrects the result and recovers when it fails.
 
-Distinguish two useful comparisons:
+For a proposed feature or inaccessible system, draft concrete acceptance tests and give a provisional assessment based on the available evidence. When a working product is accessible, run appropriate reversible checks using copies or test environments as needed. Include representative successful tasks and consequential failure or ambiguity cases proportional to the feature's risk.
 
-- **Capability test** — explicitly specify the required tool or action. Can the agent use it correctly under the stated access conditions?
-- **Choice test** — give the agent the goal with the relevant tools available, without naming the preferred tool. Does it select it, and what usable result follows?
+## Test the capability and execution
 
-Compare like conditions where feasible. Record model, available tools/actions, account permissions, environment, source artifacts and task constraints where they affect interpretation. Explore uncontrolled path differences as diagnostic observations.
+Compare the same goal and constraints across relevant routes, including the incumbent workflow. When tool selection matters, distinguish a capability test (explicitly specify the required action) from a choice test (give the goal with relevant tools available and allow natural selection). Record the model, available actions, account permissions, state, source artifacts and environment when these matter.
 
-## Reconstruct execution
+Inspect actual call logs, UI actions, returned data and saved artifacts where available. For consequential steps, record the initiator, available action, selection, execution, result, failure and recovery. Distinguish advertised capability, exposed action, permission, orchestration, actual business operation and resulting artifact. Missing calls can reflect unavailable actions, discoverability, selection of an alternative or failure. A deployment or protocol label alone leaves action coverage and outcome unknown.
 
-Inspect actual call logs, UI actions, returned data, and saved artifacts using the tools and access available. For consequential steps, record the initiator (user or agent), selection, available action or interface, execution mechanism, result, failure and recovery. Keep the following facts separate:
+## Verify the user's outcome
 
-- Entry surface, advertised capability and actions actually exposed to the assistant.
-- Protocol or orchestration, execution method (such as API, browser interaction, or object-level editing), and the business operation or model actually used.
-- Identity, permissions, target project, persistent state, cost and failure conditions.
-- Actual output, including whether it preserves structure, can be reopened and modified, and satisfies the original goal.
+Use testable criteria relevant to the promise:
 
-A missing call could result from unavailable actions, lack of discoverability, selection of an alternative, or execution failure; use trace evidence to separate those explanations. Local versus remote deployment alone leaves action coverage, authorization and output quality undetermined.
+- **Task quality:** inspect actual output against factual, functional and format requirements; check that the destination can use it.
+- **Control and continuity:** verify targeted edits, required preserved content, saved/reopened state and user review or correction when relevant.
+- **Failure handling:** check material edge cases, ambiguous intent, access failures and recovery; evaluate whether the user can complete the task safely and with acceptable effort.
+- **Cost and effort:** record human interventions and repair separately from calls, retries, latency and resource costs. Include unsuccessful attempts in comparable effort or cost measures.
 
-## Verify the final outcome
+Mark each test passed, failed, blocked or untested, with evidence. Define any requested ratings relative to these acceptance criteria. Critical failures such as losing required content or inability to complete the promised task must be visible regardless of other strengths. Single trials reveal concrete paths and do not establish general reliability or preference.
 
-Open, inspect or run the delivered artifact where feasible. Compare before and after against the acceptance conditions. For precise edit tasks verify the target and required non-target content, real save state, reopening and downstream use. Track user interventions and repair effort separately from agent calls, retries, latency and resource consumption. Compare equivalent units and include failed runs when computing cost or success.
+## Decide readiness and next action
 
-When direct execution is impossible, identify the missing environment or permission and provide reproducible test instructions with unverified claims marked. Respect the user's explicit tool and source constraints throughout execution.
-
-## Translate results into product decisions
-
-For each meaningful friction, name the actual mechanism, the proposed change, what it is expected to affect, relevant measurement and remaining dependencies. A routing issue may be addressable through tool declarations or discovery, while permission, execution and artifact quality require their own changes.
-
-Report an outcome-based comparison, trace-backed findings, limitations and the most informative follow-up test or implementation. An individual trial can reveal a concrete failure path. Claims of general performance or preference require suitable repeated comparable trials.
+Give an assessment of value relative to the alternative and performance on the tested scope, priority failure or unknown, and a recommendation to ship within stated conditions, narrow, fix or validate. For key issues connect the trace or observation to a concrete intervention and retest criterion. If direct execution was unavailable, provide reproducible test instructions. Explain what would justify wider rollout or adoption and what remains unverified.

@@ -1,12 +1,12 @@
 ---
 name: product-growth-diagnosis
-description: Diagnose a product's acquisition, activation, repeat-use, referral, or paid adoption bottleneck and decide where to invest next. Use when evaluating GTM or product-led growth, channel performance, retention cohorts, or whether a growth initiative creates meaningful incremental adoption.
+description: Diagnose why an existing product is not gaining or retaining users and decide where to invest growth effort. Use for acquisition, activation, repeat-use, referrals, paid adoption, retention or funnel diagnosis, including early products with little analytics.
 license: MIT
 ---
 
-# Product growth diagnosis
+# Growth diagnosis
 
-Map the series of user choices that produce sustainable growth for this product. Use observed behaviors to prioritize the next investment.
+Identify the user choices that limit meaningful growth and decide whether to invest in reaching new people, helping them succeed, improving repeat value, or monetizing existing use. Start with the business or adoption outcome the builder wants and the evidence available.
 
 ## Define the events that make growth real
 
@@ -28,8 +28,8 @@ Treat these as provisional interpretations. Check actual data for segment differ
 
 Compare the best feasible alternatives for the limiting event. For channels, distinguish audience size, reachable eligible users, qualified use, incremental adoption and contribution. When testing a growth loop, trace how a completed task produces a useful input, invitation, or artifact that another person can use to reach their own value event. Count that downstream event as well as sharing or traffic.
 
-Use available cohort or event data to calculate relevant conversion and uncertainty. If critical data are missing, specify the smallest instrumentation, follow-up, or channel test that can distinguish the competing explanations. A useful decision may be to prioritize one successful subtask or embedded surface.
+Use available cohort or event data to calculate the relevant conversions, denominators, observation window and uncertainty. For an early product with sparse analytics, reconstruct recent tasks and user choices from available records. Mark possible bottlenecks as hypotheses and specify the minimum event or follow-up needed to distinguish them. For example, follow up when a user has another real need and record which method they choose and whether it succeeds. A useful decision may be to prioritize one successful subtask or embedded surface.
 
 ## Deliver a resource decision
 
-Give the strongest supported bottleneck, the relevant segments and evidence, the next investment or experiment, the outcome metric and the competing result that would redirect resources. Where an intervention costs meaningfully more, compare incremental qualified outcomes or contribution over a matched window. Avoid spending scarce effort on volume metrics that do not distinguish the user's preferred outcome.
+Give the strongest supported bottleneck or highest-priority evidence gap, the affected users and evidence, a prioritized next investment or experiment, the outcome metric and an observable result that would redirect resources. Where an intervention costs meaningfully more, compare incremental qualified outcomes or contribution over a matched window. Avoid spending scarce effort on volume metrics that do not distinguish the user's preferred outcome.

@@ -1,47 +1,47 @@
 ---
 name: product-opportunity
-description: Investigate whether a real user need warrants investing in a new product, feature, integration, or service. Use when a developer is deciding what to build, comparing an idea with existing alternatives, narrowing a target market, or planning the smallest test that could change a product investment decision.
+description: Evaluate whether a product, feature, side project or business idea is worth the next investment. Use to assess or score an idea, compare directions, find what existing solutions leave unsolved, or revisit a build decision after new evidence.
 license: MIT
 ---
 
-# Product opportunity review
+# Idea evaluation
 
-Help the user make an actual product investment decision. Match the depth of the investigation to the stakes, evidence, and time available. A useful outcome can be a decision to build, narrow, test, or set an idea aside, with a reason that the user can verify. The user's goal may be personal utility, learning, public benefit, or a sustainable business.
+Help the builder decide what to commit now. Separate the user's reason to change their current approach from the builder's reason to invest.
 
-## Find the choice the user is trying to change
+## Frame the choice
 
-Use the available project context and the user's recent concrete experiences. Identify the following where they could change the decision:
+Use the conversation and available project materials first. Identify the goal, proposed commitment, constraints and what else the builder could do with that effort. Distinguish personal utility, learning, open-source adoption and commercial return when they lead to different decisions.
 
-- A specific person encountering a specific task or desire, and what a satisfactory result looks like.
-- What they actually do today, including workarounds, tools they already pay for, assistance from others, deferral, or doing nothing.
-- The important improvement they would gain and the costs of trying, switching, learning, or maintaining the new solution.
-- How the developer could reach these users and provide the improvement repeatedly, at a cost consistent with the developer's goals.
+Anchor the idea in one situation. Who needs what outcome, when, and how do they manage today? What would count as good enough? If all you have is a sentence, give a provisional reading, the strongest plausible alternative and a way to check the key assumption. Ask only when the missing answer would materially change the work.
 
-If the user starts with an App, feature or technology, consider which underlying progress would make it useful. If the intended result is unclear, use the available evidence and ask only questions that could materially change the investigation. If there are distinct plausible users or tasks, keep their opportunity hypotheses distinct.
+## Check the claim most likely to change the decision
 
-## Investigate the strongest alternative
+Consider five questions. Go deepest where a different answer would change the investment.
 
-Compare the work the user needs to complete, across all realistic alternatives. In AI-product opportunities, explicitly consider the strongest relevant general-purpose assistant or agent with its available research, tools, memory and integrations. When an incumbent can already meet the user's acceptable standard, ask what meaningful residual benefit remains.
+| Question | What to look for |
+|---|---|
+| Does the outcome matter? | A recent occasion, frequency, consequences, workarounds or abandoned attempts. For a new creative experience, look for voluntary effort after seeing or trying it. |
+| Why switch? | Where the user's best accessible option falls short. Compare the whole cost of achieving the same acceptable result, including learning, setup, repair and risk. |
+| Can we deliver it repeatedly? | Required access, actual execution, revisions, handoff and support across relevant inputs. Identify reliance on the creator's intervention. |
+| Can users find and adopt it? | The moment of need, who controls discovery or permission, independent first success and voluntary choice when another need arises. |
+| Is it worth sustaining? | For personal work, benefit versus upkeep. For open source, independent benefit versus support load. For a business, buyer, actual commitment, reachable volume and contribution after delivery costs. |
 
-Choose research that can change the investment decision. Use project records, actual user stories, public documentation, or direct task testing where available. Current product claims and capabilities call for current sources. A feature list can establish advertised capabilities; actual outcomes require observing the task, its access conditions, its usable output, and any burden or repair. If a user reports a failure, distinguish potential causes such as discoverability, access, implementation, or lack of fit before recommending a new feature.
+For a new product, investigate what it would displace, including manual work, doing nothing and a capable general agent with tools when relevant. For a feature request, check existing functionality, discovery, account limits and failure conditions before recommending a build. Consider a smaller change at the point of friction.
 
-Where feasible and within the user's authorized scope, do the useful work now: compare real alternatives, inspect relevant artifacts, check a claim against its primary source, or perform a reversible task test. Record the environment or conditions where they matter. Mark source claims, observations, inferences, and untested assumptions accurately. Explain when a source covers a different audience or event. Treat missing prices, costs, market size, or conversion data as open questions rather than inventing estimates.
+**When a consequential premise is checkable, check it.** Use primary sources for current claims and cite the decisive evidence. With suitable access and a representative input, try the strongest existing route within scope. Inspect the usable result against the user's criteria, including a follow-up change when relevant. State what worked, what still required effort and which conditions remain untested. A small clean sample may miss the very constraint behind the request.
 
-## Decide what is worth doing next
+Match evidence to the claim. Assigned trials show what happened on that route. Voluntary selection, successful delivery and payment are separate events. When linking behaviors, check identities, occasions and denominators. Total task time can help prioritize a workflow. Estimating time saved by a change requires isolating the affected step or comparing equivalent runs.
 
-Look for the most important uncertainty that could change what the user actually builds or whether they build it at all. Consider a smaller capability in an existing workflow alongside a standalone product when the task suggests it. Compare the expected benefit against the cost of testing, building, acquiring users, and maintaining the offering. Frequency, severity, context, reachable users and competing alternatives can matter in different combinations; a low-frequency high-value task can be viable.
+If evidence conflicts, identify a plausible alternative explanation and the observation that would distinguish it. Stop researching when the remaining question requires user action or the answer would no longer affect the decision.
 
-Choose one of the following as a practical working judgment, with any relevant conditions:
+## Return a decision the builder can use
 
-- **Build** — the evidence supports a bounded implementation or directly useful personal tool, given its cost and purpose.
-- **Test** — a specific important uncertainty can be resolved with a relatively small experiment.
-- **Narrow** — a more specific user, task, or product surface has better evidence or a clearer route to value.
-- **Set aside** — current alternatives are adequate, the opportunity is weak, or the required effort is disproportionate to the goal.
+Lead with **scope and action** in the user's language. Name the user and smallest worthwhile outcome, then recommend building, testing first or setting aside. A narrower scope can accompany any action. Bound the commitment by the user's constraints and label any suggested budget. Explain the strongest reason for the choice and the evidence most likely to reverse it.
 
-For an important unresolved market question, offer a concrete way to observe behavior: a real person completing a task, a comparable actual workflow, a response to a genuine offer, or a next real occasion on which they choose a solution. Specify the result that supports continuing, and the result that changes or stops the proposed investment. Interest, sign-ups, purchases, retained usage and outcomes provide different evidence. Free and open-source tools can be evaluated through actual use, completed work, repeated voluntary use, contribution, and sustainable maintenance effort.
+When uncertainty matters, leave one usable next step, such as a realistic task brief, an acceptance check or a test offer. Specify who does what, under what conditions, what to observe and which outcomes justify continuing, changing or stopping. Distinguish a failed test from one that never reached the right person or situation. Use the builder's requirements or economics to set thresholds.
 
-If enough evidence already exists to act, recommend the action and proceed within the user's scope. If only real customer action can answer the remaining question, identify and prepare the smallest useful next action. Work with the user's preferred degree of autonomy; public research and drafting may be carried out directly within scope, while outreach, publication, charges, and other external actions require appropriate authorization.
+Adapt the output to the request:
 
-## Deliver the useful result
-
-Use a concise format appropriate to the decision, in the user's language. Include the current working judgment, the strongest supporting or contrary evidence, the existing alternative that matters most, and the next action or measurement if needed. Include factual sources and precise conditions where relevant. If new evidence changes the recommendation, explain what changed. Prioritize actual evidence and progress over long lists of frameworks, arbitrary scores, and generic strategy advice.
+- **Compare ideas:** use the same objective and budget, recommend which to pursue first, and identify what would reverse the ranking.
+- **Reassess:** show which prior assumption the new observation supports, contradicts or leaves open. Update only affected judgments and the next action.
+- **Score:** when requested or useful, define the standard for each relevant dimension. Use 0 = fails, 1 = major gaps, 2 = partial, 3 = meets, 4 = clearly exceeds, U = unknown, N/A = irrelevant. Give the basis per rating. For a requested total, explain weights and coverage, keep unknowns out of the calculation and surface decisive blockers separately.

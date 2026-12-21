@@ -1,5 +1,5 @@
-name: Real use or comparison
-description: Share a genuine product decision, a result, or a limitation of a skill.
+name: Real product use
+description: Share the product decision you faced and what the skill helped you do.
 title: "[Use] "
 body:
   - type: markdown
@@ -23,7 +23,7 @@ body:
     id: result
     attributes:
       label: What happened when you used the skill?
-      description: Useful new evidence, work completed, errors, or anything that fell short. Feel free to report that plain AI was equally useful.
+      description: What did you discover or change? What action did you take next? What was missing or difficult?
     validations:
       required: true
   - type: textarea
@@ -35,7 +35,7 @@ body:
   - type: textarea
     id: comparison
     attributes:
-      label: Optional comparison details
+      label: Optional context or comparison details
       description: Agent/model, links to shareable results, your normal AI workflow, what you actually did next, or time spent.
     validations:
       required: false

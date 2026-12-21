@@ -1,30 +1,32 @@
 # Product Thinking Skills
 
-An open-source toolkit for independent builders, product managers, researchers, designers, and engineers making product decisions with AI agents.
+An open-source toolkit for independent builders and small product teams making real product decisions with AI agents. Evaluate an idea before investing, inspect how users complete a task, review an AI feature, diagnose growth, or decide what to charge.
 
-The skills distill lessons from a product research capstone: understanding unfamiliar systems, finding value in a real workflow, testing AI integrations, auditing evidence, and making growth and pricing choices. Each skill is designed for a specific decision and can be used independently with your own project materials.
+The skills distill lessons from a product research capstone into task-specific methods. Bring your idea, product, user records or proposal to get a grounded assessment, a prioritized next action, and a way to verify it. The toolkit is experimental and improves through real product use and feedback.
 
-The toolkit is experimental. Its proposed benefit is better decisions, fewer avoidable mistakes, and less research and rework. Incremental value over a strong general-purpose AI workflow remains a hypothesis to test through actual use.
+## Choose what you need to decide
 
-## Choose a skill
-
-| Skill | When to use it | What you get |
+| What are you working on? | Skill | What you get |
 |---|---|---|
-| [Product Thinking](skills/product-thinking/SKILL.md) | You have an intertwined or unclear product problem | A focused investigation with the relevant specialist guidance |
-| [Product Opportunity](skills/product-opportunity/SKILL.md) | You're deciding whether to invest in an idea | A comparison of existing alternatives, investment judgment, and next test |
-| [Domain Mapping](skills/domain-mapping/SKILL.md) | You're entering an unfamiliar industry or role | An outcome-oriented map, dependencies, and research gaps |
-| [Product Boundary](skills/product-boundary/SKILL.md) | You're choosing between an app, integration, or embedded feature | A recommendation on product scope, ownership, and distribution |
-| [Workflow Diagnosis](skills/workflow-diagnosis/SKILL.md) | Users hit a problem in a task or handoff | A diagnosis of the failure and a targeted intervention or test |
-| [AI Product Evaluation](skills/ai-product-evaluation/SKILL.md) | You're evaluating assistants, AI features, tool integrations, or automations | Execution traces, artifact acceptance checks, and comparable task evaluation |
-| [Product Evidence Audit](skills/product-evidence-audit/SKILL.md) | A claim, chart, metric, or recommendation needs verification | Recomputed evidence, defensible conclusions, and decision implications |
-| [Product Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | You're unsure whether to invest in acquisition, activation, retention, or referrals | An evidence-based bottleneck and the next growth investment or test |
-| [Pricing Experiment](skills/pricing-experiment/SKILL.md) | You're considering a new paywall, plan, pass or pricing model | A buying hypothesis, experiment comparison and incremental economics |
+| Is this idea worth my next week? | [Idea Evaluation](skills/product-opportunity/SKILL.md) | What existing options already solve, where value remains, and what to build, test or set aside |
+| Where should I improve my product's user journey? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | Task walkthrough, key friction, what to fix and concrete test criteria |
+| Is my AI feature useful and ready? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | User value, task acceptance, test findings and readiness or repair priorities |
+| Why are users failing to adopt or return? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | Growth bottleneck or key evidence gap, and the next investment or experiment |
+| What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | Buying occasion, pricing and packaging rationale, and a practical purchase or rollout test |
 
-Use the entry skill when the problem spans multiple areas, or call a specialist directly when you know the decision you need to make. For example, an evidence audit can establish whether user research supports a workflow problem, followed by workflow diagnosis to determine an intervention. Each skill can also be used alone.
+Additional specialist skills can be used directly when you have a more specific question.
+
+| What are you working on? | Skill | What you get |
+|---|---|---|
+| Should this be an app, plugin, embedded feature, or API? | [Product Scope & Integration](skills/product-boundary/SKILL.md) | Scope, product surface, ownership, and integration dependencies |
+| How does work happen in an unfamiliar domain? | [Domain Mapping](skills/domain-mapping/SKILL.md) | Outcome-oriented workflow, roles, dependencies, and research gaps |
+| Does this data really support the claim? | [Evidence Audit](skills/product-evidence-audit/SKILL.md) | Recomputed evidence, corrected conclusions, and implications for the decision |
+
+Unsure which question to start with? Invoke [Product Thinking](skills/product-thinking/SKILL.md) and describe your situation. Each skill can be used independently with your own context, materials and available tools.
 
 ## Install
 
-In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs), install the toolkit:
+In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs), install the released toolkit:
 
 ```sh
 npx skills add irisli0926/product-opportunity --skill '*'
@@ -36,52 +38,60 @@ Or install an individual skill:
 npx skills add irisli0926/product-opportunity --skill product-opportunity
 ```
 
-Alternatively, copy any skill folder under [skills/](skills/) into your agent's skills directory (for example, `~/.codex/skills/`). Restart your agent if it needs to refresh its available skills.
+To use the skills from your local checkout, copy the desired folders under [skills/](skills/) into your agent's skills directory (for example, `~/.codex/skills/`). Restart your agent if needed to refresh the available skills.
 
 ## Try it on your actual product
 
 In Codex, invoke a skill with its `$skill-name`. In other agents, ask to use the corresponding skill.
 
 ```text
-$product-thinking Our prototype has a few enthusiastic testers, but I am
-unsure where to invest next. Here are our test notes and task records.
-Help me decide what evidence and action matter most.
+$product-opportunity I have one weekend. My script already resizes icons.
+Should I improve it for myself or turn it into a paid asset tool?
+Here are the project requirements and the latest export. Check what's missing.
 ```
 
 ```text
-$ai-product-evaluation Compare two routes for updating an existing project.
-Here are the starting file and requirements. Inspect the actual results,
-what each assistant called, what survived the edit, and repair effort.
+$workflow-diagnosis Here is my prototype. Walk through a new user's first
+project, inspect what they actually get, and tell me the top issue to fix
+and the exact criteria to verify the fix.
 ```
 
-You can also try the [original Workbench opportunity case](cases/workbench.md) and the [toolkit practice cases](cases/toolkit.md) with sample inputs for each new specialist. Bring real artifacts and project constraints whenever possible. Your agent can use its available research and execution tools to investigate actual tasks, subject to appropriate access.
+```text
+$ai-product-evaluation Here is our AI editing feature. Evaluate whether it
+can meet the user's task requirements, test the available paths, and identify
+what must work before it is ready for release.
+```
 
-## Try a comparison
+```text
+$product-growth-diagnosis Here are our signup, first successful task and
+return-use records. Where should I invest my next week of development?
+```
 
-Run two fresh conversations using the same current model, information, tools and comparable effort.
+```text
+$pricing-experiment We are deciding between charging by the project and
+monthly access. Help me recommend a suitable initial offer and design a test
+of whether the relevant buyers actually accept it.
+```
 
-- A. Use your best ordinary AI workflow, with the skill unavailable or disabled.
-- B. Use the same request and inputs with the relevant skill enabled.
+A short description is enough for a preliminary assessment. Bring actual product access, task records, evidence, and constraints when possible; the agent can inspect them and carry out relevant reversible checks within your authorized scope. If you ask for scores, the skills distinguish the available evidence from unknown conditions and tie ratings to the decision.
 
-Compare what you can verify, such as consequential errors, meaningful new evidence, completed work, usefulness of the next action, time and rework. If you carry out an experiment, record what happened. You can use a practice case to check mechanics or your own live product decision to test practical value.
-
-The skill is worth keeping if it achieves comparable quality with less effort or improves a meaningful outcome. Findings from one comparison have limited scope. If plain AI performs equally well or better, we want to hear that too.
+You can also try the [original Workbench opportunity case](cases/workbench.md) or [practice cases](cases/toolkit.md) to get familiar with the skills.
 
 ## Share what happened
 
 [Report a real use or comparison](https://github.com/irisli0926/product-opportunity/issues/new?template=real-use.yml) in two or three sentences. We especially want to know:
 
-- Which skill did you use and what were you trying to achieve?
-- What happened, and how did it affect your actual decision or work?
-- Would you use it again? Why?
+- Which product decision were you making?
+- What did the skill help you discover, change, or do next?
+- Would you use it again when you face a similar task? What could be improved?
 
-Public issues are optional. Share material you have permission to disclose.
+Public issues are optional. Share material you have permission to disclose. If you compare with your usual AI workflow, tell us what differed in quality, effort or the actual decision. Comparable results can also help us improve the skills.
 
 ## 中文
 
-Product Thinking Skills 是一组面向独立开发者、产品经理及产品实践者的开源 Agent Skills。从真实任务出发，帮助你研究陌生领域、寻找产品机会、判断产品边界、诊断工作流、实测 AI 能力、复核研究证据，以及决定增长和定价的下一步。
+Product Thinking Skills 是面向独立开发者和小型产品团队的开源 Agent Skills。你可以在有 idea 时评价立项机会，已有产品时检查用户旅程、分析 AI 能力是否值得交付、诊断增长问题，或研究怎么收费。领域研究、产品范围与集成、数据证据审查是可独立使用的专业能力。每次从你的真实任务与材料出发，形成有依据、可执行、可验证的下一步。
 
-如果不知道该调用哪个 Skill，可以先用 `$product-thinking` 描述你的真实困境。也欢迎直接调用单项能力，带上项目中的实际材料和待决策问题。我们希望通过真实试用检验这些方法能否为通用 AI 带来额外价值。
+如果不确定调用哪项，可以先用 `$product-thinking` 描述你现在的产品困境。欢迎在真实产品决策后分享体验与建议。
 
 ## License
 

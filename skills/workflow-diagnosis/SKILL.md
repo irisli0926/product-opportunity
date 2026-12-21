@@ -1,36 +1,31 @@
 ---
 name: workflow-diagnosis
-description: Diagnose where a real user task breaks down and turn observations into a specific product intervention or task-based test. Use for UX friction, journey analysis, failed onboarding or editing, user testing, handoffs, or discrepancies between perceived ease and usable outcomes.
+description: Audit a product's user journey, onboarding, task completion, editing, handoffs, or usability and identify what to fix first. Use with a product URL, prototype, screenshots, recordings, observed friction or task data; also design concrete task tests and acceptance criteria.
 license: MIT
 ---
 
-# Workflow diagnosis
+# Product journey audit
 
-Locate the earliest consequential failure in a real task, understand competing explanations, and propose a measured improvement.
+Find where the product's core promise becomes hard to realize, and turn the evidence into a targeted fix or user test.
 
-## Reconstruct the task
+## Define a representative journey
 
-Start at the user's intention and end at the artifact or outcome they can actually use. Use recordings, events, interviews, screenshots, logs, submitted work, or your own authorized reproduction. Keep assigned paths, actual paths, and proposed ideal paths distinct. Trace who chose or performed each important step, what state they were in, and the result.
+Select a specific user, trigger, goal and useful outcome. Use the user's materials and current product access. If the brief is broad, select the highest-value task suggested by the product and say which scenario is being audited. Include the first meaningful result, subsequent editing or handoff, and recovery where relevant; adapt the stages to the actual task.
 
-Distinguish starting successfully, obtaining an initial result, revising it accurately, and completing a usable result. Use the milestones that matter for this task. A report of ease or satisfaction provides evidence about the person's experience; inspect the actual outcome where available.
+With authorized access, walk the real path and inspect the result. If you only have a mockup, screenshot, documentation or user report, review what it supports and identify which steps require live testing. Distinguish a walkthrough by the agent or reviewer from behavior of real target users. Keep proposed, assigned and observed paths separate. Do not infer prevalence or user feelings from a single inspection.
 
-## Investigate the blocking condition
+## Inspect the journey
 
-When a user misses or fails an action, verify the existing product surface and relevant account, version, context, and permissions. Consider:
+For each consequential milestone, record the user's intention, action or entry, expected outcome, actual outcome or unknown, and evidence. Look at discovery and comprehension, access, first useful result, execution, feedback and recovery, and usable completion as appropriate. Separate first results from accurate revisions and delivery.
 
-- The capability is unavailable, restricted, or present on a different surface.
-- The user cannot find it or misunderstands which object or state is active.
-- The user attempts the correct action but execution, state preservation, or quality fails.
-- The available result works but creates repair, transfer, or downstream acceptance costs.
+When an action fails, check the actual capability, account, version, context and permissions. Different fixes apply to missing functionality, restricted access, difficulty finding or understanding the action or active state, execution or quality failure, and downstream transfer or repair cost. Identify competing explanations and a small check to distinguish them. A documented feature may be present on a different surface or unavailable to the tested account.
 
-These explanations require different interventions. Use a direct task test, relevant documentation, or comparable evidence to distinguish them. Label remaining hypotheses, including assumptions about design intent. A single user's observed difficulty can identify a reproducible failure and suggest a test; its prevalence requires evidence about the relevant population.
+Use a compact review such as stage, expectation, finding, evidence, and proposed action. Mark relevant checks as passed, failed, blocked or untested. For an initial design review, mark hypotheses as such. Prioritize blocking outcomes, material rework, and lesser friction based on task impact, observed frequency when available, and the cost of action. If a rating is requested, define its anchors against task impact and keep evidence limitations explicit.
 
-## Design the intervention and test
+## Specify the fix and how to verify it
 
-Target the actual point of failure and preserve legitimate adjacent workflows. For example, if a later instruction might mean revising an existing artifact or starting a new one, test both intentions before adopting an automatic default. If users are blocked by permission, an interface hint may improve understanding while a permission change addresses access.
+Target the cause and preserve adjacent legitimate paths. If a subsequent instruction might mean either editing existing work or starting a new artifact, test both before choosing an automatic default. If evidence supports several explanations, propose a discriminating test before changing the product.
 
-Give task tests a common brief, a meaningful acceptance criterion, and a realistic revision or follow-on action when relevant. Let participants choose their natural path if the question is preference; assign equivalent conditions if the question is execution. Preserve initial and final artifacts, actual paths, failed attempts, user effort, and relevant access conditions. Keep participant instructions focused on the goal when investigating discoverability.
+For the priority issue, give a reproducible test with the starting condition, participant goal, success criteria, observable result, variant or comparison if relevant, and regression conditions. For discoverability tests give the goal without naming the intended action. For controlled execution comparisons use equivalent briefs and environments. Record initial and final artifacts, actual paths, failed attempts and human effort. For example, an address update passes when the intended order's saved address changes and unrelated orders remain intact after reopening.
 
-## Deliver the diagnosis
-
-State the observed friction, supporting evidence, best current explanation, remaining alternatives, and the specific change or discriminating test. Measure a meaningful outcome such as successful target edit with required details preserved, ready-to-use completion, or repair time. Name what would support continuing, revising, or abandoning the proposed intervention. Where evidence supports only a problem observation, carry the solution forward as a testable candidate.
+Deliver the overall judgment for the scenario, the most important friction and evidence, the first fix or research action, and how the user can verify improvement. Do feasible checks now, and identify necessary untested scenarios. When evidence is thin, prioritize resolving the most consequential unknown.

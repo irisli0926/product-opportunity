@@ -1,6 +1,6 @@
 ---
 name: domain-mapping
-description: Build an evidence-grounded map of an unfamiliar industry, business process, or professional role to support a product decision or practical learning. Use when the actors, handoffs, necessary capabilities, decision rights, or system dependencies are unclear.
+description: Understand how work happens in an unfamiliar industry, business process or professional role before designing a product or entering that domain. Use when you need to map actual actors, inputs, outputs, handoffs, decision rights and dependencies.
 license: MIT
 ---
 
@@ -12,7 +12,7 @@ Help the user understand how a domain produces a real outcome and where a produc
 
 Choose a representative transaction, service, or deliverable. Identify its starting event, satisfactory end state, relevant geography or segment, and the user's research purpose. For role learning, start with a real deliverable that another person needs and trace what makes it usable.
 
-Find a relevant process reference model, standard, or industry terminology guide when one exists. Use it as a starting vocabulary. Verify how the specific industry or organization actually works using operating documentation, artifacts, practitioners' accounts, and examples. Mark differences between reference practice and observed implementation.
+Find a relevant process reference model, standard, or industry terminology guide when one exists and it can clarify the work. Use it as a starting vocabulary. Verify how the specific industry or organization actually works using operating documentation, artifacts, practitioners' accounts, and examples. Mark differences between reference practice and observed implementation.
 
 ## Trace the outcome in both directions
 
@@ -30,4 +30,4 @@ For each unresolved link, identify whether the current problem is missing knowle
 
 ## Deliver a usable map
 
-Present an end-to-end path, the important actors and exchanges, and the supported versus inferred dependencies. A table, annotated diagram, or concise narrative is sufficient. Give sources for factual claims and flag observations that apply only to a particular organization. End with the highest-value next research question, opportunity, or role-learning exercise appropriate to the user's objective.
+Present an end-to-end path, the important actors and exchanges, and the supported versus inferred dependencies. A table, annotated diagram, or concise narrative is sufficient. Give sources for factual claims and flag observations that apply only to a particular organization. For a product idea, identify which role or handoff could contain a valuable problem and distinguish observed friction from a gap in research. End with the highest-value next research question, opportunity, or role-learning exercise appropriate to the user's objective.
