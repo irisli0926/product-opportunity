@@ -9,7 +9,7 @@ The skills distill lessons from a product research capstone into task-specific m
 | What are you working on? | Skill | What you get |
 |---|---|---|
 | Is this idea worth my next week? | [Idea Evaluation](skills/product-opportunity/SKILL.md) | What existing options already solve, where value remains, and what to build, test or set aside |
-| Where should I improve my product's user journey? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | Task walkthrough, key friction, what to fix and concrete test criteria |
+| Where do users get stuck or leave with the wrong result? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | What worked, where the task broke down, what to fix or test first and how to verify it |
 | Is my AI feature useful and ready? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | User value, task acceptance, test findings and readiness or repair priorities |
 | Why are users failing to adopt or return? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | Growth bottleneck or key evidence gap, and the next investment or experiment |
 | What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | Buying occasion, pricing and packaging rationale, and a practical purchase or rollout test |
@@ -32,10 +32,16 @@ In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs
 npx skills add irisli0926/product-opportunity --skill '*'
 ```
 
-Or install an individual skill:
+Or install just the skill you need. For Idea Evaluation, run
 
 ```sh
 npx skills add irisli0926/product-opportunity --skill product-opportunity
+```
+
+For Product Journey Audit, run
+
+```sh
+npx skills add irisli0926/product-opportunity --skill workflow-diagnosis
 ```
 
 To use the skills from your local checkout, copy the desired folders under [skills/](skills/) into your agent's skills directory (for example, `~/.codex/skills/`). Restart your agent if needed to refresh the available skills.
@@ -51,10 +57,13 @@ Here are the project requirements and the latest export. Check what's missing.
 ```
 
 ```text
-$workflow-diagnosis Here is my prototype. Walk through a new user's first
-project, inspect what they actually get, and tell me the top issue to fix
-and the exact criteria to verify the fix.
+$workflow-diagnosis Here's my prototype and a sample project. A designer
+needs to replace one icon and hand the updated set to a developer.
+Try it on a copy. What should I fix first and how can I tell it's fixed?
 ```
+
+Only have a recording, screenshots or a support ticket? Ask for a preliminary
+audit and a task you can give a user. Try the [address change case](cases/toolkit.md#3-product-journey-audit--changing-a-dispatch-address).
 
 ```text
 $ai-product-evaluation Here is our AI editing feature. Evaluate whether it

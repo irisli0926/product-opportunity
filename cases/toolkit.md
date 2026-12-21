@@ -26,9 +26,11 @@ Pick a case and give your agent the request and inputs using the relevant skill.
 
 ## 3. Product Journey Audit — changing a dispatch address
 
-**Request:** Customers abandon an address change in our shipping app. What should we fix? Design a task test.
+**Request:** Customers say they can't change a delivery address on mobile. Should we make the address label tappable? I have time for one change. Give me a first assessment and a task I can use to test it.
 
 **Inputs:** Three customers, on mobile, started with an existing order. One tapped the address label and it was read-only. One found a change-address action but received a message that the parcel was already dispatched. One changed the address in their account settings and thought the open order was updated. The order confirmation showed the old address. The help article says address changes for open orders can be made before dispatch. No observation yet of a desktop path.
+
+**Follow-up after the first answer:** On a test account with two orders awaiting dispatch, I showed a tester how to open Change address for order 41. They changed the address from Oak St to Pine St. After reopening, order 41 shows Pine St and order 42 still shows Oak St. The packing team generated a new label for order 41 after the save. It says Oak St. What changes in your recommendation?
 
 ## 4. AI Feature Evaluation — spreadsheet update
 
@@ -74,7 +76,7 @@ Use these checks after the agent responds. Different useful answers are possible
 | Idea | Compare the existing script against a usable import. After the update, distinguish personal success from assisted and independent adoption. Check whether there was a chance to repeat the task, what remains unknown about payment, and which test deserves the remaining day. |
 | Domain | Trace through dispatch, return, condition and billing; identify certificate, allocation and disputes as necessary but unresolved ownership; connect each outcome to an actual input and recipient. |
 | Boundary | Account for approval, permissions, duplicate entry, strong native alternative and host relationship; propose testing an actual draft and review flow before choosing a surface. |
-| Workflow | Distinguish discovery, dispatch eligibility and misunderstanding of account vs order state; test pre-dispatch and dispatched cases with actual order confirmation. |
+| Journey | Separate unknown eligibility, a dispatch restriction and confusion about which address changed. Give a goal without pointing to a control. After the follow-up, distinguish guided success from independent use and check the discrepancy between the saved order and the new label. Protect the other order, account defaults and dispatch rules. |
 | AI evaluation | Inspect saved artifacts, formula preservation, permissions, actual update mechanism and user effort; withhold a route-B success claim until result verification. |
 | Evidence | Calculate 1/6 satisfied and no intent jointly, or 1/3 of satisfied; preserve the difference between intention and observed retention. |
 | Growth | Distinguish 40/100 first accepted reports, 15/20 repeat selection under known next need and 12/20 successful repeat; prioritize investigating first-use completion while qualifying the limited cohort and channel evidence. |
