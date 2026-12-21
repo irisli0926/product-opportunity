@@ -1,10 +1,17 @@
 name: Real use or comparison
-description: Share a genuine product decision, a result, or a limitation of the Skill.
+description: Share a genuine product decision, a result, or a limitation of a skill.
 title: "[Use] "
 body:
   - type: markdown
     attributes:
-      value: Thank you for trying Product Opportunity. A couple of sentences are enough. Please omit private customer or business information.
+      value: Thank you for trying Product Thinking Skills. A couple of sentences are enough. Please omit private customer or business information.
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill did you try?
+      placeholder: product-opportunity, workflow-diagnosis, or another skill
+    validations:
+      required: false
   - type: textarea
     id: decision
     attributes:
@@ -15,7 +22,7 @@ body:
   - type: textarea
     id: result
     attributes:
-      label: What happened when you used the Skill?
+      label: What happened when you used the skill?
       description: Useful new evidence, work completed, errors, or anything that fell short. Feel free to report that plain AI was equally useful.
     validations:
       required: true

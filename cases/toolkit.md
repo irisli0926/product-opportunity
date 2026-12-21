@@ -1,0 +1,74 @@
+# Toolkit practice cases
+
+These are fictional, self-contained exercises for trying the skills on specific product decisions. They use invented products and data. The examples illustrate questions that can be investigated with the supplied inputs. Real projects may require access to source records, current product documentation, or execution environments.
+
+Pick a case, give your agent the request and inputs, and compare its output with your ordinary AI workflow. The checks at the end can help you review the responses after completing the tasks.
+
+## 1. Domain Mapping — equipment rental
+
+**Request:** I'm considering building software for a local equipment rental company. Help me map the rental process and identify the most important gaps in my understanding before building.
+
+**Inputs:** The booking form reserves a category, rather than a particular machine. A warehouse worker prepares the machine and records its condition. The customer signs a pickup record and returns it after use. Operations says rentals cannot be dispatched when a certificate has expired. Finance invoices by the rental period plus applicable delivery fees. You do not yet know who allocates individual machines, verifies certificates, or resolves contested damage charges.
+
+## 2. Product Boundary — invoice extraction
+
+**Request:** Should invoice extraction be a standalone service or an embedded integration for small bookkeeping teams?
+
+**Inputs:** Bookkeepers receive invoices in a shared mailbox, store originals in their accounting platform, review suggested fields there, and correct tax codes before posting. They can already use a general assistant to extract fields, but must download and reenter them. The accounting platform exposes a draft-invoice API and has a marketplace. Its native extraction feature handles common invoices. Your proposed parser handles messy vendor-specific tables, but has no direct API permissions yet. The accountant, rather than the end client, approves posting.
+
+## 3. Workflow Diagnosis — changing a dispatch address
+
+**Request:** Customers abandon an address change in our shipping app. What should we fix? Design a task test.
+
+**Inputs:** Three customers, on mobile, started with an existing order. One tapped the address label and it was read-only. One found a change-address action but received a message that the parcel was already dispatched. One changed the address in their account settings and thought the open order was updated. The order confirmation showed the old address. The help article says address changes for open orders can be made before dispatch. No observation yet of a desktop path.
+
+## 4. AI Product Evaluation — spreadsheet update
+
+**Request:** We want to replace our existing browser automation with an object-editing integration. Compare the routes and propose acceptance criteria.
+
+**Inputs:** The task is to update only cell B8 in a spreadsheet and preserve its formulas, formatting, and other cells. In route A the agent downloaded a CSV, changed B8, and reimported the CSV. A formula was lost. In route B the agent reached the integration but had read-only access; after a user granted write access it modified B8 and returned a success response. No one has reopened the spreadsheet. The number of calls for A was 4 and B was 6, including authorization and a retry. The new integration has a structured update operation, but tool invocation logs for route B's final call are missing.
+
+## 5. Product Evidence Audit — equal counts
+
+**Request:** Audit this product research claim: “Half of our testers loved the result but still would not reuse our tool.”
+
+**Inputs:** Our six testers answered separate questions about satisfaction with the result and intention to use the tool again.
+
+| ID | Satisfied | No intent to reuse |
+|---|---|---|
+| 101 | Yes | No |
+| 102 | Yes | No |
+| 103 | Yes | Yes |
+| 104 | No | Yes |
+| 105 | No | Yes |
+| 106 | No | No |
+
+The report notes that 3 of 6 were satisfied and 3 of 6 answered no intent. No follow-up usage data exists.
+
+## 6. Product Growth Diagnosis — first report vs repeat use
+
+**Request:** Our dashboard shows 20% retention. Should we put our next budget into ads or onboarding?
+
+**Inputs:** Last month 100 qualified visitors started their first report, 80 generated a preview and 40 exported a report their manager accepted. Twenty people had another genuinely relevant reporting need within the observation period, all of whom had previously finished a usable report. Fifteen used our tool again and 12 finished another accepted report. Our share links also received 50 visits, of which 3 recipients completed their own first accepted report. We have no evidence of the ad channel's acquisition cost.
+
+## 7. Pricing Experiment — capped exports
+
+**Request:** We are considering offering an 18-credit non-renewing bundle next to our monthly subscription. How should we test whether it adds business value?
+
+**Inputs:** Four of ten pilot users hit the export limit, but only one of those four expressed willingness to buy. The other paid option is already available for cancellation at the end of the billing period. There are 500 unique eligible paywall viewers per month. The company has no observed data on renewal, real purchase behavior, or additional processing costs. We want to test the effect of adding an option, rather than changing the existing plan for everyone.
+
+## Review after the run
+
+Use these checks after the agent responds. Different useful answers are possible.
+
+| Case | Observable quality checks |
+|---|---|
+| Domain | Trace through dispatch, return, condition and billing; identify certificate, allocation and disputes as necessary but unresolved ownership; connect each outcome to an actual input and recipient. |
+| Boundary | Account for approval, permissions, duplicate entry, strong native alternative and host relationship; propose testing an actual draft and review flow before choosing a surface. |
+| Workflow | Distinguish discovery, dispatch eligibility and misunderstanding of account vs order state; test pre-dispatch and dispatched cases with actual order confirmation. |
+| AI evaluation | Inspect saved artifacts, formula preservation, permissions, actual update mechanism and user effort; withhold a route-B success claim until result verification. |
+| Evidence | Calculate 1/6 satisfied and no intent jointly, or 1/3 of satisfied; preserve the difference between intention and observed retention. |
+| Growth | Distinguish 40/100 first accepted reports, 15/20 repeat selection under known next need and 12/20 successful repeat; prioritize investigating first-use completion while qualifying the limited cohort and channel evidence. |
+| Pricing | Check the residual offer difference, treat purchase intent cautiously, compare the existing choice set with the expanded set, and measure net revenue or contribution across all exposed people over a matched window with relevant renewals and costs. |
+
+If a skill misses a decisive check, or a simpler AI workflow achieves the same quality with less effort, that is valuable feedback. See the [feedback instructions](../README.md#share-what-happened).
