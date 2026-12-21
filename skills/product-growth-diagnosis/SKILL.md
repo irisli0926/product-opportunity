@@ -1,35 +1,31 @@
 ---
 name: product-growth-diagnosis
-description: Diagnose why an existing product is not gaining or retaining users and decide where to invest growth effort. Use for acquisition, activation, repeat-use, referrals, paid adoption, retention or funnel diagnosis, including early products with little analytics.
+description: Decide where to invest in growth when acquisition, activation, return use, referrals or paid adoption disappoint. Diagnose a drop across cohorts or reconstruct adoption from a few customer records when analytics are sparse.
 license: MIT
 ---
 
 # Growth diagnosis
 
-Identify the user choices that limit meaningful growth and decide whether to invest in reaching new people, helping them succeed, improving repeat value, or monetizing existing use. Start with the business or adoption outcome the builder wants and the evidence available.
+Help a builder choose where the next week or dollar can produce more successful users or sustainable revenue. Identify the competing uses of that budget and the outcome that would settle the choice.
 
-## Define the events that make growth real
+## Check what changed
 
-Trace a relevant user's task from discovery and eligibility through access, first useful result, another real need, voluntary selection and successful repeat work. Include payment or qualified referral when relevant. Define a successful result at the useful task or subtask level; the user's broader job may continue elsewhere.
+Reconstruct the reported metric from available events, definitions and dates. Keep the dashboard definition visible alongside the behavior the builder cares about. For example, a return visit might retrieve an old file, repair yesterday's failed export or start a new job. Count each according to the actual promise. An accepted edit can be the entire value event even if the project finishes elsewhere.
 
-Use observable event definitions, eligible cohorts, consistent units and time windows. For example, visiting a page, being assigned to try a tool, generating an output and completing useful work describe different events. Record acquisition surfaces including embedded or partner paths when appropriate. Keep qualified reach and real adoption distinct.
+- Specify the eligible unit (person, team or task), entry event, ordered success event, window and cutoff. Deduplicate retries and reconcile identities across entry points where possible. Check whether missing events reflect instrumentation or missing work. Show counts behind rates.
+- For a decline, compare cohorts at equal time since entry. Separate incomplete windows from observed zeros. Check for changed event definitions, access, seasonality or shifts in channel mix before explaining a trend. If the mix changed, compare within segments and, where useful, apply the same segment weights to both periods.
+- With only anecdotes, reconstruct recent tasks including a failure or an alternative choice. Give the strongest provisional explanation and a way to distinguish it from its closest rival. Avoid estimating prevalence from selected records.
 
-## Locate the most consequential leak
+## Locate a choice worth changing
 
-- If people struggle to find or access the product but successful users voluntarily reuse it, investigate distribution, positioning, access and eligibility.
-- If many try it but few get usable results, investigate task execution, onboarding and repair before expanding traffic.
-- If users succeed once but choose an alternative when they next need the task, inspect relative value, trigger, switching costs and context continuity.
-- If repeat use is strong but buying or contribution is weak, investigate the paid value, buyer and cost of delivery.
-- If sharing generates traffic but few recipients complete a useful task, investigate the path from the shared artifact or template to recipients' own work.
+Follow the relevant branch. Check whether the same people actually passed through adjacent steps before dividing one count by another.
 
-Treat these as provisional interpretations. Check actual data for segment differences, overlapping acquisition paths, censored time windows and people whose next need has yet to arise. A one-off task may have satisfied its purpose; measure repeat choice relative to actual demand where possible.
+- **Reach and first use.** Trace qualified reach → access → attempt → first usable result. Separate assigned trials from voluntary use. Look at one failed attempt beside a success. Distinguish misunderstanding the promise, blocked access and inability to finish. If a cap intervened, check how much of the allowance went to failed attempts.
+- **Return.** Start with first successes. Separate confirmed next need, confirmed no new need and unknown follow-up. Within known opportunities, count who chose the product again, who succeeded with it and who switched or deferred. Report success per opportunity as well as success among those who chose it. A follow-up sample can be selective. Keep the original cohort rate separate. If cadence is unknown, ask about the next actual occasion, what was reused and which alternative won.
+- **Distribution and payment.** For a shared artifact, follow unique recipients through their own useful result. Report visits separately. For a partner, check audience overlap and what would have happened through existing channels. For paid adoption, locate the payer, offer visibility, purchase and continued value. Is the break before buyers even see the offer?
 
-## Connect growth investment to a mechanism
+## Allocate the next investment
 
-Compare the best feasible alternatives for the limiting event. For channels, distinguish audience size, reachable eligible users, qualified use, incremental adoption and contribution. When testing a growth loop, trace how a completed task produces a useful input, invitation, or artifact that another person can use to reach their own value event. Count that downstream event as well as sharing or traffic.
+Lead with one priority and the strongest alternative. Compare plausible extra accepted outcomes over the same budget and horizon. Where supported, use eligible opportunities × achievable absolute lift × subsequent success rate. Label assumptions, check capacity and cost, and show the lift needed to beat the alternative if estimates are weak. The biggest drop can be hard to influence.
 
-Use available cohort or event data to calculate the relevant conversions, denominators, observation window and uncertainty. For an early product with sparse analytics, reconstruct recent tasks and user choices from available records. Mark possible bottlenecks as hypotheses and specify the minimum event or follow-up needed to distinguish them. For example, follow up when a user has another real need and record which method they choose and whether it succeeds. A useful decision may be to prioritize one successful subtask or embedded surface.
-
-## Deliver a resource decision
-
-Give the strongest supported bottleneck or highest-priority evidence gap, the affected users and evidence, a prioritized next investment or experiment, the outcome metric and an observable result that would redirect resources. Where an intervention costs meaningfully more, compare incremental qualified outcomes or contribution over a matched window. Avoid spending scarce effort on volume metrics that do not distinguish the user's preferred outcome.
+Give a test someone can run now, the target segment, change, comparison, outcome, downside to watch and result that would switch the priority. If measurement is the constraint, supply a minimal event or follow-up question and say how each answer would change the spend. On new evidence, update the allocation.

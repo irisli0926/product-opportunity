@@ -1,32 +1,35 @@
 ---
 name: product-boundary
-description: Choose whether to build a standalone app, plugin, embedded feature, API or integration, and decide which parts of the user task the product should own. Use when product scope, workflow continuity, distribution or host dependency is the decision.
+description: Decide which parts of a user task to own and where to deliver them. Compare a standalone app, plugin, embedded feature, integration or API when workflow continuity, host control or access to customers changes the product choice.
 license: MIT
 ---
 
 # Product scope and integration
 
-Help the user choose how much of a real job a product should own, and through which surface it should deliver that value.
+Help the builder choose a boundary they can deliver and sustain. Keep settled opportunity decisions intact. Name the part of the job users would choose this product for, where they would invoke it and what stays with others.
 
-## Start with a real task and current path
+## Follow one piece of work
 
-Identify the trigger, the user's existing workflow, the acceptable result and the part of the job that needs improvement. Use the builder's candidate surfaces when provided; consider another shape when it could materially improve delivery or adoption. Trace where work is initiated, where relevant context and artifacts live, where the choice to use a capability is made, and where the result needs to go next.
+Start with a recent task. Where did it begin, what already existed, and who accepts the result? Trace a consequential revision as well as first creation. A user can start elsewhere and still need this product every time an approved asset changes.
 
-Separate the moments at which a user starts a job, adopts a capability for the first time, edits existing work, or finishes a deliverable. Each may have a different best surface. A recurring subtask can sustain a valuable capability even when another product owns the broader workflow.
+Separate three decisions that often get bundled together.
 
-## Compare feasible boundaries
+- **Responsibility.** Which change or outcome does the product promise? Which decisions, records and approvals stay with the customer or host?
+- **Surface.** Where is the user or agent when they need that change? Who discovers, chooses and enables it? A cross-project queue may deserve a workspace even if edits belong inside each project.
+- **Delivery.** What reads the input and writes the result? An API can support several surfaces. A plugin can still require a disruptive export and reimport.
 
-For each credible surface, trace the same task through it. Include the best existing workflow and a smaller intervention where applicable. Check:
+## Compare the same task across plausible routes
 
-- What the user gains, including continuity of context, control, fewer transfers, or better output, and the switching, learning, or setup burden.
-- Who owns task context, project state, identity, permissions, output format, and future editing. Determine which transfers and recovery paths actually work.
-- Who controls discovery, tool selection, access to users, billing, and attribution. A host can be a distribution partner and also supply a competing capability.
-- Why each party would adopt, expose, pay for, or maintain the arrangement. Consider the host's native alternative, integration cost, support burden, dependency risk, and the creator's ability to capture value.
+Include the strongest native or manual route and the builder's candidates. Consider a smaller bridge such as an import format if it removes the costly handoff. Compare what changes for one ordinary case and the case where the proposed product should win. Count setup, transfers, review, corrections and ongoing maintenance when they affect the choice. Derive time or quality targets from the current path and the builder’s constraints. Label proposed thresholds when no requirement exists.
 
-Verify current capabilities and access conditions where the choice depends on them. Treat a common protocol or advertised integration as evidence about a possible route. Test the specific task and required handoffs to establish actual utility. If a standalone experience creates a significant benefit, name that benefit and the work it requires.
+For the decisive handoff, specify **source and identity → allowed read or change → authoritative destination → who can verify, revise and recover**. Check the target account, actual supported actions, permissions, preserved links and editable state. If two versions can diverge, decide who resolves the conflict. After an ambiguous write, reconcile the destination before retrying so a duplicate or stale update cannot erase a correction. A missing permission today may be recoverable. An unsupported operation changes the feasible scope.
 
-## Recommend the smallest coherent boundary
+Verify current host documentation or artifacts where possible. With authorized access, try a round trip on a copy. Reopen in the receiving tool, make a correction and check what happens on retry or loss of access. Preserve human approvals and unrelated work. Label documented, tested, blocked and unknown parts separately.
 
-Compare alternatives against the user's objective, task acceptance conditions, and available resources. Give a recommendation with the product's proposed responsibility and the parts handled by existing tools or partners. Identify the most consequential ownership or distribution dependency and a bounded test that could change your choice. Show a simple comparison of viable surfaces when it helps, with their responsibility for the user task, important handoff and dependency, and who captures the value. If access or feasibility is unknown, distinguish a proposed boundary from a validated route.
+## Check adoption and viability
 
-An opportunity decision may already be settled. In that case, concentrate on delivery and ownership choices rather than reopening market research.
+Why would the user choose this over the built-in option? Why would the host expose it, and who pays or bears support costs? Distinguish marketplace presence, installation, selection and incremental successful work. If a host or agent chooses for users, test explicit invocation and unaided selection separately. Check whether the builder can observe outcomes, retain the customer relationship or earn enough from usage. Consider what remains valuable if the host copies the feature or changes access.
+
+## Recommend a boundary
+
+Give a concrete division of work. For example, “We propose line items and link each to the source. The accounting system owns the editable draft. The accountant posts it.” Explain why the strongest alternative loses and what to defer. If the preferred route is blocked, give a workable interim path and its remaining cost. End with the smallest real handoff test, what must survive it and the result that would change the choice.

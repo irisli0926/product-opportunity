@@ -11,22 +11,22 @@ The skills distill lessons from a product research capstone into task-specific m
 | Is this idea worth my next week? | [Idea Evaluation](skills/product-opportunity/SKILL.md) | What existing options already solve, where value remains, and what to build, test or set aside |
 | Where do users get stuck or leave with the wrong result? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | What worked, where the task broke down, what to fix or test first and how to verify it |
 | What can users safely hand over to AI? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | What AI improves over today's workflow, what needs review and how to test the release decision |
-| Why are users failing to adopt or return? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | Growth bottleneck or key evidence gap, and the next investment or experiment |
-| What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | Buying occasion, pricing and packaging rationale, and a practical purchase or rollout test |
+| Should I spend the next week on acquisition, activation or repeat use? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | A check on the reported drop, who had a chance to return and where to spend next |
+| What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | A quote to test with a buyer or a rollout decision based on purchases, renewals and costs |
 
 Additional specialist skills can be used directly when you have a more specific question.
 
 | What are you working on? | Skill | What you get |
 |---|---|---|
-| Should this be an app, plugin, embedded feature, or API? | [Product Scope & Integration](skills/product-boundary/SKILL.md) | Scope, product surface, ownership, and integration dependencies |
-| How does work happen in an unfamiliar domain? | [Domain Mapping](skills/domain-mapping/SKILL.md) | Outcome-oriented workflow, roles, dependencies, and research gaps |
-| Does this data really support the claim? | [Evidence Audit](skills/product-evidence-audit/SKILL.md) | Recomputed evidence, corrected conclusions, and implications for the decision |
+| Should this be an app, plugin, embedded feature, or API? | [Product Scope & Integration](skills/product-boundary/SKILL.md) | What to own, what stays with the host and a handoff test for the biggest dependency |
+| How does work happen in an unfamiliar domain? | [Domain Mapping](skills/domain-mapping/SKILL.md) | One case traced through the people and records involved, with questions for the next field visit |
+| Does this data really support the claim? | [Evidence Audit](skills/product-evidence-audit/SKILL.md) | A reproducible check, wording you can use and which decisions still hold |
 
-Unsure which question to start with? Invoke [Product Thinking](skills/product-thinking/SKILL.md) and describe your situation. Each skill can be used independently with your own context, materials and available tools.
+Unsure which question to start with? Invoke [Product Thinking](skills/product-thinking/SKILL.md) with the options on the table and how much time you have. It starts the analysis for you. Each skill can be used independently with your own context, materials and available tools.
 
 ## Install
 
-In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs), install the released toolkit:
+In an agent environment supported by the [Skills CLI](https://www.skills.sh/docs), install the toolkit from the default branch:
 
 ```sh
 npx skills add irisli0926/product-opportunity --skill '*'
@@ -81,15 +81,25 @@ Have a tool trace or a saved file? Try the [spreadsheet update case](cases/toolk
 to see how new evidence changes a release decision.
 
 ```text
-$product-growth-diagnosis Here are our signup, first successful task and
-return-use records. Where should I invest my next week of development?
+$product-growth-diagnosis Our weekly reporting tool shows 20% retention.
+Here are the export logs and notes from teams we followed up with.
+Should we buy ads or change onboarding? What would change your mind?
 ```
 
 ```text
-$pricing-experiment We are deciding between charging by the project and
-monthly access. Help me recommend a suitable initial offer and design a test
-of whether the relevant buyers actually accept it.
+$pricing-experiment A studio needs 20 exports for one project. We charge
+$15 a month for 25. Each export costs $0.40, support is $4 per order
+and fees are 4%. Draft a one-off quote. When would monthly be better?
 ```
+
+Already running a test? Try [adding a bundle](cases/toolkit.md#7-pricing-review--capped-exports) or [diagnosing repeat use](cases/toolkit.md#6-growth-diagnosis--first-report-vs-repeat-use).
+
+For a more specific question, try one of these requests.
+
+- `$domain-mapping` I have ten minutes with the rental desk. Which records should I ask to see before designing dispatch software?
+- `$product-boundary` Our parser handles unusual invoices. Should we build a review app or send editable drafts to the accounting tool?
+- `$product-evidence-audit` The chart says satisfied testers won't return. Check the survey rows and give me a defensible headline.
+- `$product-thinking` We have half a day. Should we fix access or add a paid plan? Here are the tickets and survey totals.
 
 A short description is enough for a preliminary assessment. Bring actual product access, task records, evidence, and constraints when possible; the agent can inspect them and carry out relevant reversible checks within your authorized scope. If you ask for scores, the skills distinguish the available evidence from unknown conditions and tie ratings to the decision.
 

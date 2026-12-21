@@ -1,33 +1,33 @@
 ---
 name: domain-mapping
-description: Understand how work happens in an unfamiliar industry, business process or professional role before designing a product or entering that domain. Use when you need to map actual actors, inputs, outputs, handoffs, decision rights and dependencies.
+description: Learn how an unfamiliar industry, operation or professional role delivers an outcome. Trace a case across people and systems, find who decides or accepts each handoff, and identify what to verify before a field visit or product proposal.
 license: MIT
 ---
 
 # Domain mapping
 
-Help the user understand how a domain produces a real outcome and where a product or professional role fits into that system.
+Give the user a working explanation they can check with someone who does the job. Anchor it in the decision or learning goal. A founder planning a site visit needs different detail from a new operator learning what to deliver.
 
-## Establish the boundary
+## Pick a case that exposes the system
 
-Choose a representative transaction, service, or deliverable. Identify its starting event, satisfactory end state, relevant geography or segment, and the user's research purpose. For role learning, start with a real deliverable that another person needs and trace what makes it usable.
+Choose a specific order, service or deliverable, its trigger and an end state someone can recognize. State the relevant setting, segment or geography. If only the industry is given, sketch who exchanges work, information and money, then choose one illustrative route and name an important variant it leaves out. Ask only if that choice would materially change the answer.
 
-Find a relevant process reference model, standard, or industry terminology guide when one exists and it can clarify the work. Use it as a starting vocabulary. Verify how the specific industry or organization actually works using operating documentation, artifacts, practitioners' accounts, and examples. Mark differences between reference practice and observed implementation.
+Use a relevant standard or process model for vocabulary when helpful. Look for actual forms, work samples, operating instructions, practitioner accounts and downstream requirements. Cite sources close to the links they support. A procedure establishes expected practice. An observed workaround describes that case. If they conflict, show where and look for the version, location or exception that explains it.
 
-## Trace the outcome in both directions
+## Trace forward, then work back
 
-- Follow the representative case forward from its trigger. For each consequential handoff, identify the input, activity or decision, output, receiver, and acceptance condition.
-- Work backward from the required end state. Identify prerequisites, information, authorizations, resources, and quality checks that must exist for the outcome to occur.
-- Reconcile the two paths. A required capability inferred from an outcome may be supplied by software, a person, a partner, or an informal workaround. Record its implementation and owner as unknown until supported.
+Follow the object as it changes. A reservation for a class of equipment must at some point become a pickup record for one machine. Identify what connects them. When items split, merge or get swapped, reconcile identifiers before linking a complaint to a particular handoff. For each consequential handoff, show who sends what, the receiving role, how it accepts or rejects the result and what becomes possible next. Include informal steps outside the system.
 
-A process hierarchy describes what activities belong together. A dependency map describes what must pass between them. Preserve the distinction when drawing the system. Add participants, decision rights, economic incentives, and failure recovery where they explain the outcome. Distinguish the beneficiary, operator, approving party, and payer when their interests differ.
+Work back from a downstream action such as dispatch or billing. What information, authorization or physical condition must already hold? Match it to an upstream output. Distinguish observed links, reported practice and requirements whose implementation is unknown. A required check could be manual, outsourced or built into another step. Leave its owner open until supported.
 
-## Resolve the most important gaps
+Where failure would change the picture, trace one real or explicitly hypothetical exception. Who can stop the work? Where does it go back, what record changes, and how does the next person learn it can resume? Keep customer-facing promises, backstage work and decision rights distinct. Add the payer or beneficiary when incentives affect the flow.
 
-Focus research on links that affect the product decision or learning objective. Search for concrete work artifacts, operating procedures, exception handling, role responsibilities, and downstream requirements using the domain's actual vocabulary. Prefer sources with direct knowledge of the relevant setting. Where useful, ask a practitioner to walk through a recent specific case.
+## Make the map useful
 
-For each unresolved link, identify whether the current problem is missing knowledge or an observed operational defect, what evidence could distinguish them, and what would change if the answer were different. Investigate only as deeply as the user's purpose warrants.
+Show the shortest readable path and the dependencies that explain it. A list of departments cannot show whether work gets through. Keep current practice separate from proposed changes.
 
-## Deliver a usable map
+- **Before building**, separate a gap in our knowledge from observed delay, re-entry or rework. Identify the affected role, consequence and current workaround. Explain which competing interpretations would lead to different investments.
+- **For role learning**, give a sample assignment with the inputs, judgment the role can make, escalation boundary, recipient and acceptance criteria. Distinguish an illustrative exercise from verified local duties.
+- **For fieldwork**, give a ready-to-use prompt tied to the decisive gap. For example, “Show me the last reservation you couldn't release. Which record changed, and how did the counter know it was ready?” Name the record to inspect and a contrasting case to request.
 
-Present an end-to-end path, the important actors and exchanges, and the supported versus inferred dependencies. A table, annotated diagram, or concise narrative is sufficient. Give sources for factual claims and flag observations that apply only to a particular organization. For a product idea, identify which role or handoff could contain a valuable problem and distinguish observed friction from a gap in research. End with the highest-value next research question, opportunity, or role-learning exercise appropriate to the user's objective.
+When new records arrive, update the affected links and the decision. A single exception can refute an asserted rule without telling us how often it happens.

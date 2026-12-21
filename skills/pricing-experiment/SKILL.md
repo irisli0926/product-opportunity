@@ -1,37 +1,39 @@
 ---
 name: pricing-experiment
-description: Review how a product should charge, what paid packages to offer, or whether an existing price, usage limit, paywall or subscription should change. Use for initial pricing suggestions, offer comparisons and experiments in actual buying behavior and incremental contribution.
+description: Choose a first price or package, change a paywall or subscription, or evaluate a pricing test. Draft a concrete offer, compare buying behavior and estimate what the change earns after refunds, switching and delivery costs.
 license: MIT
 ---
 
 # Pricing review
 
-Help the builder identify a suitable paid offer, assess what can be justified today, and choose how to validate it through actual buying behavior and economics.
+Start with the decision the builder faces. A first quote needs a buyer and credible terms. A rollout needs evidence about what changes across the whole business. Use only the parts that affect the decision.
 
-## Understand the buying occasion
+## Find the purchase that could change
 
-Identify the buyer, their task and triggering occasion. Separate task complexity and required capability from frequency and duration of use. Consider budget, payer, access, existing entitlements, free alternatives and willingness to pay separately. A user can move between demand situations.
+Take one recent job. What capability and volume did it need, how often does it recur, and who can authorize payment? Check actual alternatives including existing entitlements, free workarounds and doing nothing. A one-off job can require advanced features. A frequent user may already have access through work.
 
-Inspect current offers and value delivered where available. Trace experiencing useful value, reaching a price or usage constraint, seeing an offer, accepting or leaving, and using the purchase. With participant records, cross-check whether people reaching the constraint are also willing to buy. Report blocked tasks, stated intent and actual purchases separately.
+Identify what the buyer could already do, including canceling renewal or buying again. Trace value received, limits hit, offer seen, intent, purchase and use separately. Match people across records before claiming blocked users would pay. Check whether retries consumed the allowance before the user got a usable result.
 
-## Review or propose an offer
+## If the builder needs a price
 
-For initial pricing, compare credible offers by their relevant outcomes, included allowances, unit, terms and real costs using current evidence where necessary. Choose one or a small number of candidate packages aligned to how the buyer needs the result (for example, periodic access, project delivery or usage). Give a provisional price or range when the available evidence supports it, explain its rationale and flag untested assumptions. Use a cost floor or break-even calculation when inputs permit; an alternative's list price is a reference point rather than proof of willingness to pay.
+Give buyer-facing terms they could show today. State the result or allowance, billing unit, amount and currency, term, renewal or expiry, and what happens at the limit. Explain who should stick with the existing option. For a migration, specify which customers and commitments would be affected.
 
-For an existing product, evaluate which task is under-served, whether the paid benefit is clear, the real purchase barrier, the offer terms and the potential economic result. If asked for scores, rate these observable conditions and mark purchase or economics unknown when evidence is missing.
+- Compare the bill for a realistic light and heavy job, including bursts, overages or unused credits. Find where the preferred plan flips. Check that the buyer can predict the bill and that serving a demanding job is viable.
+- Use actual alternatives, past purchases or the value of avoided work to anchor a test price. Show what remains from one sale after costs. Verify relevant plan terms when possible. Estimate variable cost including retries, payment fees and support. With a fractional fee f and other variable cost c per sale, a zero-contribution price is c / (1 − f). State assumptions. A floor or competitor price cannot establish willingness to pay.
+- When evidence is thin, label the amount a trial quote and give its rationale. If even the unit or currency is unresolved, give a conditional quote or ask for the decisive input. For low traffic, prepare a transparent paid pilot. Record eligible offers, acceptances, payments, delivery cost and reasons for declining. A few sales can answer feasibility questions without identifying an optimal price.
 
-## Design the buying test
+## If the builder is changing an offer
 
-For an added offer, compare today's choice set with today's choices plus the new offer. For a replacement or mechanism question, compare appropriately matched terms. Identify bundled differences and the question each comparison can answer. For little traffic, prepare a transparent real offer or paid pilot; for enough traffic, design a controlled experiment with eligibility, assignment, exposure, observation window, primary outcome and justified decision or stopping conditions.
+Match the comparison to the question. To **add** a pass, keep today's choices in both arms and add the pass in one. To **replace** a plan, compare old and new menus. To isolate renewal terms, hold price, allowances, placement and other terms constant. A menu test alone cannot explain buyer motives.
 
-Measure actual purchase or conversion for demand learning, and net contribution for a commercial rollout where applicable. Account for incremental buyers, switching from existing offers, renewals, refunds, usage and support costs. Over a matched window, use these calculations as relevant:
+Define eligibility, stable assignment unit, exposure, observation window, primary metric and decision rule before interpreting results. If the change affects who reaches or loads the offer, compare all eligible assigned units in each arm. Use all unique viewers when assignment happens at a common paywall trigger. Include nonbuyers. Check allocation, exposure logging, follow-up maturity and uncertainty before recommending a rollout.
 
-- Net revenue per exposed user = (collected revenue less refunds and defined revenue adjustments) / all exposed users, including non-buyers.
-- Contribution per exposed user = (net revenue less associated variable costs) / all exposed users.
-- Incremental contribution per exposure = treatment contribution per exposure minus control contribution per exposure. Multiply by equivalent expected exposures and subtract additional fixed deployment costs to estimate total impact, allowing for segment or reach changes.
+Over the same window in each arm, compute what the data allow.
 
-Choose a window that captures material renewal and cost effects. Make accounting conventions explicit, compare user experience guardrails, and use sensitivity or break-even analysis for uncertain inputs. Prepare the test or offer within scope; actual customer outreach, live price changes and charges require authorization.
+- Net receipts = collections across all plans and renewals less refunds and applicable adjustments.
+- Contribution per unit = (net receipts − associated variable costs) / eligible units. Show receipts per unit separately. Count each fee once.
+- Rollout impact ≈ difference in contribution per unit × comparable future units − incremental fixed cost. Show a break-even condition if renewal or service cost could reverse the result.
 
-## Deliver the pricing decision
+Compare new purchases with displaced short stays and lost renewals. Arm totals already reflect switching within the window. Avoid subtracting it twice or assigning individual buyers a hypothetical alternative. Flag any later effects still unobserved.
 
-Give the buyer and occasion, the recommended offer with rationale and unknowns, a useful comparator and the next validation step. Specify what success or failure would mean for launching, keeping or changing the offer. If a buyer or cost condition is still unknown, state how to learn it. Keep the depth proportional to the actual pricing question.
+Recommend what to quote, test, keep or stop. State what would change the decision, including a customer guardrail such as surprise bills or refund requests. Keep draft offers and test designs separate from authorized outreach, live changes and charges.
