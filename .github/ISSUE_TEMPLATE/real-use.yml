@@ -1,0 +1,34 @@
+name: Real use or comparison
+description: Share a genuine product decision, a result, or a limitation of the Skill.
+title: "[Use] "
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for trying Product Opportunity. A couple of sentences are enough. Please omit private customer or business information.
+  - type: textarea
+    id: decision
+    attributes:
+      label: What were you trying to decide?
+      placeholder: I was considering building ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened when you used the Skill?
+      description: Useful new evidence, work completed, errors, or anything that fell short. Feel free to report that plain AI was equally useful.
+    validations:
+      required: true
+  - type: textarea
+    id: reuse
+    attributes:
+      label: Would you use it again, and why?
+    validations:
+      required: false
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Optional comparison details
+      description: Agent/model, links to shareable results, your normal AI workflow, what you actually did next, or time spent.
+    validations:
+      required: false
