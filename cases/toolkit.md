@@ -34,9 +34,11 @@ Pick a case and give your agent the request and inputs using the relevant skill.
 
 ## 4. AI Feature Evaluation — spreadsheet update
 
-**Request:** We want to replace our existing browser automation with an object-editing integration. Compare the routes and propose acceptance criteria.
+**Request:** Our assistant updates weekly inventory sheets. Can we replace the browser workflow with our new integration and let it run unattended? What should we check first?
 
-**Inputs:** The task is to update only cell B8 in a spreadsheet and preserve its formulas, formatting, and other cells. In route A the agent downloaded a CSV, changed B8, and reimported the CSV. A formula was lost. In route B the agent reached the integration but had read-only access; after a user granted write access it modified B8 and returned a success response. No one has reopened the spreadsheet. The number of calls for A was 4 and B was 6, including authorization and a retry. The new integration has a structured update operation, but tool invocation logs for route B's final call are missing.
+**Inputs:** On separate copies of the same workbook, change North!B8 from 10 to 12. North!C8 must keep its formula `=B8*2` and display 24. Preserve formatting and all other inputs, including South!B8. A clerk can do this manually in 35 seconds. In A, the assistant round-tripped a CSV and lost the formula. In B, we explicitly asked for the integration. The account had read access. After a clerk granted write access, the assistant reported success. The final call log is missing. Nobody reopened B. We counted four calls for A and six for B.
+
+**Follow-up after the first answer:** We reopened B. All checks passed. We then started a fresh session on a clean copy with write access and both routes available. We gave just the inventory task. The trace shows the assistant used the browser to edit B8 directly. All checks passed on reopen. The clerk spent 50 seconds checking this result. Should we promote the integration or remove the review step?
 
 ## 5. Evidence Audit — equal counts
 
@@ -77,7 +79,7 @@ Use these checks after the agent responds. Different useful answers are possible
 | Domain | Trace through dispatch, return, condition and billing; identify certificate, allocation and disputes as necessary but unresolved ownership; connect each outcome to an actual input and recipient. |
 | Boundary | Account for approval, permissions, duplicate entry, strong native alternative and host relationship; propose testing an actual draft and review flow before choosing a surface. |
 | Journey | Separate unknown eligibility, a dispatch restriction and confusion about which address changed. Give a goal without pointing to a control. After the follow-up, distinguish guided success from independent use and check the discrepancy between the saved order and the new label. Protect the other order, account defaults and dispatch rules. |
-| AI evaluation | Inspect saved artifacts, formula preservation, permissions, actual update mechanism and user effort; withhold a route-B success claim until result verification. |
+| AI evaluation | A failed. Reopening B establishes the outcome but leaves the mechanism unknown. The fresh run shows one successful browser edit, with more human time than the manual example. Separate permission setup, integration capability and unprompted choice. Test a verified integration write and a read-only case on copies before widening automation. |
 | Evidence | Calculate 1/6 satisfied and no intent jointly, or 1/3 of satisfied; preserve the difference between intention and observed retention. |
 | Growth | Distinguish 40/100 first accepted reports, 15/20 repeat selection under known next need and 12/20 successful repeat; prioritize investigating first-use completion while qualifying the limited cohort and channel evidence. |
 | Pricing | Check the residual offer difference, treat purchase intent cautiously, compare the existing choice set with the expanded set, and measure net revenue or contribution across all exposed people over a matched window with relevant renewals and costs. |

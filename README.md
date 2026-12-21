@@ -10,7 +10,7 @@ The skills distill lessons from a product research capstone into task-specific m
 |---|---|---|
 | Is this idea worth my next week? | [Idea Evaluation](skills/product-opportunity/SKILL.md) | What existing options already solve, where value remains, and what to build, test or set aside |
 | Where do users get stuck or leave with the wrong result? | [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) | What worked, where the task broke down, what to fix or test first and how to verify it |
-| Is my AI feature useful and ready? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | User value, task acceptance, test findings and readiness or repair priorities |
+| What can users safely hand over to AI? | [AI Feature Evaluation](skills/ai-product-evaluation/SKILL.md) | What AI improves over today's workflow, what needs review and how to test the release decision |
 | Why are users failing to adopt or return? | [Growth Diagnosis](skills/product-growth-diagnosis/SKILL.md) | Growth bottleneck or key evidence gap, and the next investment or experiment |
 | What should I charge, or should I change the offer? | [Pricing Review](skills/pricing-experiment/SKILL.md) | Buying occasion, pricing and packaging rationale, and a practical purchase or rollout test |
 
@@ -44,6 +44,12 @@ For Product Journey Audit, run
 npx skills add irisli0926/product-opportunity --skill workflow-diagnosis
 ```
 
+For AI Feature Evaluation, run
+
+```sh
+npx skills add irisli0926/product-opportunity --skill ai-product-evaluation
+```
+
 To use the skills from your local checkout, copy the desired folders under [skills/](skills/) into your agent's skills directory (for example, `~/.codex/skills/`). Restart your agent if needed to refresh the available skills.
 
 ## Try it on your actual product
@@ -66,10 +72,13 @@ Only have a recording, screenshots or a support ticket? Ask for a preliminary
 audit and a task you can give a user. Try the [address change case](cases/toolkit.md#3-product-journey-audit--changing-a-dispatch-address).
 
 ```text
-$ai-product-evaluation Here is our AI editing feature. Evaluate whether it
-can meet the user's task requirements, test the available paths, and identify
-what must work before it is ready for release.
+$ai-product-evaluation Our assistant drafts action items from meeting notes.
+Here are the notes, drafts and edits people made before sharing.
+Does it save work over our template? Can we let it post automatically?
 ```
+
+Have a tool trace or a saved file? Try the [spreadsheet update case](cases/toolkit.md#4-ai-feature-evaluation--spreadsheet-update)
+to see how new evidence changes a release decision.
 
 ```text
 $product-growth-diagnosis Here are our signup, first successful task and

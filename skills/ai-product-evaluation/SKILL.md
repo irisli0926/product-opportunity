@@ -1,36 +1,39 @@
 ---
 name: ai-product-evaluation
-description: Evaluate whether an AI feature, assistant, agent or integration is valuable and reliable on its intended user task. Use to review a proposed AI capability, specify launch acceptance criteria, compare AI routes, or test tool selection, task execution, correction and final artifacts.
+description: Evaluate whether an AI feature adds enough value to use and how much users can delegate. Use for proposed features, generated outputs, agent or integration traces, AI release criteria, failure investigations and retests. Compare alternatives on real tasks and verify what was delivered.
 license: MIT
 ---
 
 # AI feature evaluation
 
-Assess the user value and readiness of an AI-enabled capability. Ground the assessment in the results users need, the available alternative and the actual conditions of execution.
+Help a builder decide what the AI can take over, what still needs a person, and whether the change is worth shipping.
 
-## Define the value and acceptance criteria
+## Identify the promise
 
-Identify the user, task, expected benefit of using AI, and what the current alternative achieves. Define a representative task, starting material, hard constraints and acceptance checks; include meaningful revisions, state preservation and downstream use where applicable. Identify how the user understands the feature's limits, invokes it, reviews or corrects the result and recovers when it fails.
+Who needs which result, from what input, and how do they get it today? Identify the gain AI promises over the best practical alternative, including a rule, template or manual edit. Use available evidence. State a working assumption or ask if the answer would change the decision.
 
-For a proposed feature or inaccessible system, draft concrete acceptance tests and give a provisional assessment based on the available evidence. When a working product is accessible, run appropriate reversible checks using copies or test environments as needed. Include representative successful tasks and consequential failure or ambiguity cases proportional to the feature's risk.
+Define what counts as success **before grading**. Separate non-negotiable constraints from preferences and delegated choices. A concept image can be useful on its own. If the next person must edit the headline, try changing it in the delivered file. Distinguish a suggestion, a reviewed change and an unattended action. An acceptable draft can still be unsafe to apply automatically.
 
-## Test the capability and execution
+## Make the smallest useful test
 
-Compare the same goal and constraints across relevant routes, including the incumbent workflow. When tool selection matters, distinguish a capability test (explicitly specify the required action) from a choice test (give the goal with relevant tools available and allow natural selection). Record the model, available actions, account permissions, state, source artifacts and environment when these matter.
+Start with the user's example, ticket or ordinary task. Add a nearby case that could reverse the decision. If silence should yield no transcript, also try quiet speech. If an action can partly succeed, inspect state before retrying and check for duplicate effects.
 
-Inspect actual call logs, UI actions, returned data and saved artifacts where available. For consequential steps, record the initiator, available action, selection, execution, result, failure and recovery. Distinguish advertised capability, exposed action, permission, orchestration, actual business operation and resulting artifact. Missing calls can reflect unavailable actions, discoverability, selection of an alternative or failure. A deployment or protocol label alone leaves action coverage and outcome unknown.
+Give a reusable test with **starting state and input → request → expected result and protected state → how to check**. For a proposal, name the cheapest comparison that would justify building it. For partial records, inspect what is available now and identify the missing check. With authorized access, run reversible tests on copies or in a sandbox. Stop before unapproved live changes, sends or charges.
 
-## Verify the user's outcome
+Use equivalent inputs, permissions, task constraints and review budgets across routes. Record consequential version or environment differences. Reset state between independent trials. Preserve context within a revision. Keep retries inside the original task.
 
-Use testable criteria relevant to the promise:
+## Check the evidence that decides the case
 
-- **Task quality:** inspect actual output against factual, functional and format requirements; check that the destination can use it.
-- **Control and continuity:** verify targeted edits, required preserved content, saved/reopened state and user review or correction when relevant.
-- **Failure handling:** check material edge cases, ambiguous intent, access failures and recovery; evaluate whether the user can complete the task safely and with acceptable effort.
-- **Cost and effort:** record human interventions and repair separately from calls, retries, latency and resource costs. Include unsuccessful attempts in comparable effort or cost measures.
+- **Content or recommendations.** Compare claims, omissions and uncertainty with the source. Trace a disputed detail to the input, retrieved evidence and output where available. For subjective quality, offer comparable outputs without route labels and ask which the intended user would use and why. Distinguish your assessment from user acceptance.
+- **Actions and integrations.** Verify the actual target, side effects and persisted result, including after correction or handoff. Compare the available actions and permissions with the trace. An entry point, success message or protocol name alone cannot establish what ran. A correct result via a fallback can satisfy the user while leaving the integration unverified. A required source or route still binds.
+- **Tool choice, when relevant.** From equivalent starts, specify the action to test capability and separately give only the goal to observe selection among available options. A missing call could reflect absent access, another route or incomplete logs. Avoid inferring preference. Check the outcome in both trials.
 
-Mark each test passed, failed, blocked or untested, with evidence. Define any requested ratings relative to these acceptance criteria. Critical failures such as losing required content or inability to complete the promised task must be visible regardless of other strengths. Single trials reveal concrete paths and do not establish general reliability or preference.
+Prefer direct checks for objective requirements. Verify expected answers against trusted material. Check an automated judge against human-reviewed passes and failures. If release depends on human review, test whether a typical reviewer can catch and correct a plausible error before it takes effect. A confirmation click alone leaves that unknown.
 
-## Decide readiness and next action
+## Decide what to release
 
-Give an assessment of value relative to the alternative and performance on the tested scope, priority failure or unknown, and a recommendation to ship within stated conditions, narrow, fix or validate. For key issues connect the trace or observation to a concrete intervention and retest criterion. If direct execution was unavailable, provide reproducible test instructions. Explain what would justify wider rollout or adoption and what remains unverified.
+Lead with **the incremental benefit or unknown and the scope to ship, limit, fix or test**. Give the shortest decisive evidence. Mark material checks passed, failed, blocked or untested. Keep a correct refusal separate from task completion. A reviewer lacking access leaves a gap. A target user encountering that restriction is evidence about their experience.
+
+- Distinguish first result, agent recovery, required review and human rescue. Compare total human work through acceptance, including checking and repair. Account separately for latency, retries and spend across failures too. Fewer calls alone cannot establish savings.
+- For repeated cases, show counts and denominators by meaningful condition. Separate eventual success within budget from first attempts. Repeat variable cases when feasible. Selected complaints cannot establish prevalence. Anchor requested scores to observable criteria. Keep critical failures visible and unknowns unscored.
+- If a check fails, locate the first supported mismatch. Give one targeted change or a check that separates plausible causes. Say what would change the decision. For rollout, use the team's requirements and evidence across representative tasks. Name a fallback or stop condition when mistakes would be costly. On retest, replay the failure and a nearby valid case. Update only the claims the new evidence resolves.
