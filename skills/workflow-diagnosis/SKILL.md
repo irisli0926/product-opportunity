@@ -1,50 +1,37 @@
 ---
 name: workflow-diagnosis
-description: Audit a user journey in an existing product or prototype. Walk through a task, investigate onboarding friction, failed edits or handoffs, and decide what to fix first. Use with a URL, screenshots, recordings, support reports or task artifacts, or to design usability tests and acceptance criteria for a specific flow.
+description: Review an existing product or prototype for completeness, launch readiness or sign-off. Use for “is this ready to ship?”, “can we wrap up?”, a usability test, or a broken journey. Try the core task, challenge apparent success and decide what, if anything, must be fixed.
 license: MIT
 ---
 
 # Product journey audit
 
-Help a builder decide where to intervene in a real task and how to tell whether the change worked.
+Decide whether the intended user can take the promised result into their next step. For a broad review, pick the task whose failure would most change the release decision. State the assumed scope. Ask only if the answer would change the work.
 
-## Define success from the user's side
+## Establish what has to arrive
 
-Use the available materials. For a broad request, pick one consequential task the product promises and state your assumption. Identify the user, trigger, starting point and observable outcome. Ask only if the missing answer would change the audit.
+From the original input and the user's intent, identify the specific result they would accept, the change they requested and what must survive. Build a small independent reference. If something names or requires other parts, check those dependencies too. A faithful copy of an incomplete source can still fail the user. Establish who is responsible for that check. Use disposable copies **before** opening or indexing anything that might write back. Stay within authorization. Stop before unapproved live changes, charges or sends.
 
-Which object, version or recipient matters? What must change and what must stay intact? A draft can fully serve someone seeking inspiration. For a teammate who needs to update it tomorrow, verify they can reopen and edit it.
+Try the ordinary route with a realistic input. Follow the result to where it will be used. Inspect the actual file, recipient view or persisted state. If revisions matter, continue from the accepted version, change just one thing and use the result again. Starting fresh can hide what happens to previous work.
 
-## Check the journey now
+## Try to make success misleading
 
-With authorized access, try a representative input through the actual interface. Use disposable copies or a test environment for changes. Stop short of unapproved sends, charges or changes to live records. Check what the product signals against what was saved or received.
+Before signing off, ask which plausible failure could leave the strongest success signal intact. **Run the smallest decisive challenge now** when safe and feasible. Use the remaining budget here before collecting more routine passes.
 
-Trace consequential steps only. For each, show the expectation, action, result and evidence. Distinguish the first useful result, corrections and delivery where relevant. If someone finishes via a workaround, report both the outcome and the help, retries, tool switches or manual repairs it took.
+- If the product filters or transforms input, choose a required item near a selection boundary. Make it identifiable in the original, include an ordinary neighbor, and check both at the destination. What could disappear before counting starts?
+- If a check or preview agrees, find what it actually reads. Could the same omission fool both? Compare with the untouched source or a different reader. When a disputed metric needs reconstruction, use `product-evidence-audit` if available.
+- If a change appears successful, check the same object across the risky transition. Can you distinguish the new version from the old one? Can the user see and recover a mismatch?
 
-Keep actors and attempts distinct. Attribute evidence to user reports, observed sessions, reviewer walkthroughs or inspected artifacts. Avoid inferring feelings, prevalence or preference from an assigned route or walkthrough.
+Choose a case within the promise. If a successful run would replace good work, also try a plausible incomplete input on a copy and check recovery. Separate a broken promise from a missing safeguard outside the agreed scope.
 
-With partial materials, give a preliminary assessment. For a screenshot, inspect what signals the available action, its target and the resulting state. Label predicted friction as a hypothesis. Mark consequential checks as passed, failed, blocked or untested. An auditor lacking access leaves a step unverified. A target user denied access is an observed outcome.
+## Locate a failure before prescribing a fix
 
-## Distinguish causes that call for different fixes
+Find the last confirmed correct state and first mismatch. Vary one condition that would lead to a different intervention. For an apparent missing feature, check the actual surface, eligibility, permissions and object state. For discovery, give a neutral goal without naming the control, then separately try the intended route. Guided success leaves unaided discovery open. For a handoff, compare what was sent with what the recipient used.
 
-Locate the last confirmed correct state and the first mismatch or gap. Run the smallest safe check that could change the recommendation.
+Distinguish reported experience, your walkthrough and observed user behavior. Note workarounds, retries and human repair. If blocked, try an equivalent safe check and state what it cannot establish. A screenshot can support a hypothesis. Reviewer access limits leave a gap. A user denied access experienced a real outcome.
 
-| What you see | How to narrow it down |
-|---|---|
-| Someone asks for a missing feature or cannot start | Check the action on their surface, version, plan, role and object state. Separate a valid restriction from unclear eligibility or a missing capability. |
-| The action exists but people take another route | Give the goal without naming the control. Check what they expect to happen and to which object. Separately try the intended route from an equivalent start. If only the guided attempt works, investigate discovery or interpretation. |
-| An edit seems to undo earlier work | Start with a known-good result. Change one thing on an explicit target. Compare before, after and reopened versions for unintended changes. If that works, revisit how the original target or mode was chosen. |
-| It looks done but the next person or system cannot use it | Compare the preview, saved state and destination with the intended recipient's access. Check whether recovery preserves work or duplicates it. |
+## Make the release call
 
-A guided retry helps locate a problem. Practice and prompting prevent it from demonstrating an improvement in independent use.
+Lead with **ship, limit, fix or verify first** for the stated scope. Weigh harm, affected users, detectability and recovery against delay and displaced work. A real defect outside the current commitment can wait. If the task passes, say where to stop. One walkthrough cannot establish prevalence.
 
-## Return a decision and a retest
-
-Lead with the scenario outcome and **what to fix or check first**. Give the shortest supporting trace. Explain priority using harm, recovery effort, known frequency and cost to act. If the task works, report what passed without inventing friction.
-
-- For a supported failure, give the starting conditions, reproduction steps, mismatch and smallest targeted change. Separate observed defects from suspected internal causes.
-- For competing explanations, say how each test result changes the action. For user research, supply a neutral task prompt and observer checks. Record independent and assisted completion separately.
-- For verification, specify what to inspect, what counts as passing and a nearby legitimate path to protect. A fix for accidental new drafts must still allow deliberately starting a new one. On a retest, repeat the original conditions. Carry forward earlier acceptance checks, marking any the new evidence leaves unresolved.
-
-Define success for one attempt first. Base any rollout threshold on the team's requirements or risk. A small usability study can reveal failure modes without establishing a population success rate.
-
-If asked to score, rate task impact per check. Use 3 for a blocked or incorrect outcome, 2 for completion requiring substantial rework or help, 1 for minor recoverable friction and 0 for a clean pass. Keep unknowns unscored, frequency separate and critical failures visible.
+Give the decisive trace, including starting state, action, expected versus actual result and how to reproduce it. Separate untested risks from failures. For a fix, give the smallest intervention supported by the evidence and retest the failure alongside a valid neighboring action. For a study, supply the task and what to observe. On follow-up, preserve settled findings and update the decision.

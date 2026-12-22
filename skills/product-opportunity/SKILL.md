@@ -1,12 +1,14 @@
 ---
 name: product-opportunity
-description: Evaluate whether a product, feature, side project or business idea is worth the next investment. Use to assess or score an idea, compare directions, find what existing solutions leave unsolved, or revisit a build decision after new evidence.
+description: Decide whether to invest in a proposed product, feature or business idea. Compare the best existing option with a smaller change and the proposed build. For completeness or release of an existing product, use workflow-diagnosis.
 license: MIT
 ---
 
 # Idea evaluation
 
 Help the builder decide what to commit now. Separate the user's reason to change their current approach from the builder's reason to invest.
+
+A link to this repository identifies the collection. For an existing build’s readiness, switch to `workflow-diagnosis` if available. If installed alone, try the core task on a copy, challenge a passing result against the original input, inspect delivery and name any release blocker. Skip idea scoring for that review.
 
 ## Frame the choice
 
@@ -16,7 +18,7 @@ Anchor the idea in one situation. Who needs what outcome, when, and how do they 
 
 ## Check the claim most likely to change the decision
 
-Consider five questions. Go deepest where a different answer would change the investment.
+Focus on whichever question could change the investment.
 
 | Question | What to look for |
 |---|---|
@@ -28,20 +30,22 @@ Consider five questions. Go deepest where a different answer would change the in
 
 For a new product, investigate what it would displace, including manual work, doing nothing and a capable general agent with tools when relevant. For a feature request, check existing functionality, discovery, account limits and failure conditions before recommending a build. Consider a smaller change at the point of friction.
 
-**When a consequential premise is checkable, check it.** Use primary sources for current claims and cite the decisive evidence. With suitable access and a representative input, try the strongest existing route within scope. Inspect the usable result against the user's criteria, including a follow-up change when relevant. State what worked, what still required effort and which conditions remain untested. A small clean sample may miss the very constraint behind the request.
+With authorized access, try the best current route on a representative task. Check the actual result. If users revise or repeat, **change the same object after the first delivery and deliver again**. Preserve the state a returning user would encounter. Check that the correction arrived and unrelated work survived. Use copies, avoid live side effects and distinguish tested from documented behavior. Verify decisive current claims with primary sources.
 
-Match evidence to the claim. Assigned trials show what happened on that route. Voluntary selection, successful delivery and payment are separate events. When linking behaviors, check identities, occasions and denominators. Total task time can help prioritize a workflow. Estimating time saved by a change requires isolating the affected step or comparing equivalent runs.
+Try the smallest practical adjustment if it could close the gap. Compare the proposed build against what remains after that adjustment, including review, recovery and maintenance. Total time spent today is only an upper bound on savings. If the smaller route is good enough, say what to defer. Avoid building the proposal just to evaluate it.
 
-If evidence conflicts, identify a plausible alternative explanation and the observation that would distinguish it. Stop researching when the remaining question requires user action or the answer would no longer affect the decision.
+Match evidence to the claim. Assigned trials show what happened on that route. Voluntary selection, successful delivery and payment are separate events. When linking behaviors, check identities, occasions and denominators.
+
+Stop when further research cannot change the decision or only real user behavior can resolve it.
 
 ## Return a decision the builder can use
 
 Lead with **scope and action** in the user's language. Name the user and smallest worthwhile outcome, then recommend building, testing first or setting aside. A narrower scope can accompany any action. Bound the commitment by the user's constraints and label any suggested budget. Explain the strongest reason for the choice and the evidence most likely to reverse it.
 
-When uncertainty matters, leave one usable next step, such as a realistic task brief, an acceptance check or a test offer. Specify who does what, under what conditions, what to observe and which outcomes justify continuing, changing or stopping. Distinguish a failed test from one that never reached the right person or situation. Use the builder's requirements or economics to set thresholds.
+Leave a usable next step. If recommending a workaround you tested, include the exact action or command and its limits. Say who should try it and what would justify more investment. Derive thresholds from the builder's constraints. When the benefit is unknown, give a break-even condition or the observation still needed.
 
 Adapt the output to the request:
 
 - **Compare ideas:** use the same objective and budget, recommend which to pursue first, and identify what would reverse the ranking.
 - **Reassess:** show which prior assumption the new observation supports, contradicts or leaves open. Update only affected judgments and the next action.
-- **Score:** when requested or useful, define the standard for each relevant dimension. Use 0 = fails, 1 = major gaps, 2 = partial, 3 = meets, 4 = clearly exceeds, U = unknown, N/A = irrelevant. Give the basis per rating. For a requested total, explain weights and coverage, keep unknowns out of the calculation and surface decisive blockers separately.
+- **Score only on request.** Tie each rating to observable criteria, leave unknowns unscored and keep blockers visible. For a requested total, explain weights and coverage.

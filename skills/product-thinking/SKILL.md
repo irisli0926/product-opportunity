@@ -1,28 +1,28 @@
 ---
 name: product-thinking
-description: Start an open-ended product review when a builder is unsure what to tackle next or faces competing product decisions. Use the available evidence to choose a starting point and deliver a first decision. A specific pricing, growth, journey or other specialist request can go straight to that skill.
+description: Choose what to prioritize next week or where to start an open-ended product review when several decisions compete. Use the builder's goal, current product and constraints to make a recommendation. A specific ship or completeness check goes directly to workflow-diagnosis.
 license: MIT
 ---
 
 # Product thinking
 
-Find the choice the builder needs to make now. Use the product, intended user outcome, deadline, available effort and materials already provided. If two plausible goals would lead to different work, ask one focused question or give a conditional answer. If the user only wants to learn, explain the principle through their case.
+Find the choice about to consume the builder's time. Use the materials already available. If two plausible goals change the work, state a conditional recommendation or ask one focused question.
 
-## Choose by the decision the answer will change
+## Start with the decision
 
-Use the most relevant available skill and do the work in the same response. Respect an explicit request for a particular skill. This table also gives a starting move when only this entry point is installed.
+A link to the product-opportunity repository identifies the collection. Follow a specific skill request when given. Otherwise read the relevant available SKILL.md and do the work now. In a checkout, look under `skills/<name>/`. With only this entry installed, use the move below directly.
 
-| Pending decision | Skill | First useful move |
+| Decision | Skill | First move |
 |---|---|---|
-| Spend time on an idea? | `product-opportunity` | Compare the user's last task with the best available workaround. Identify what still justifies effort. |
-| What to fix in a task? | `workflow-diagnosis` | Trace the first mismatch through the delivered result and give a retest. |
-| How much can AI take over? | `ai-product-evaluation` | Check an output or action against the current method, including human review. |
-| Where to spend growth effort? | `product-growth-diagnosis` | Rebuild the affected cohort and find which choice or outcome changed. |
-| What should buyers be offered? | `pricing-experiment` | Draft terms for a real buying occasion or compare the economics of two menus. |
-| Where should a capability live? | `product-boundary` | Follow the same change across surfaces and locate the authoritative record and approval. |
-| How does unfamiliar work happen? | `domain-mapping` | Follow one deliverable back from the person who must accept it. |
-| Can we use this claim? | `product-evidence-audit` | Recompute the disputed inference and correct the wording and decision. |
+| Is this build complete? Ship, fix or stop? | `workflow-diagnosis` | Try the core task and inspect the result where it will be used. |
+| Is a proposed investment worth it? | `product-opportunity` | Try the strongest current option and estimate the remaining effort. |
+| Can we rely on this claim or metric? | `product-evidence-audit` | Reconstruct the eligible set and outcome independently. |
+| How much can AI take over? | `ai-product-evaluation` | Compare actual output and human repair with the current method. |
+| Where should growth effort go? | `product-growth-diagnosis` | Find the affected cohort and the choice that changed. |
+| What should buyers be offered? | `pricing-experiment` | Draft credible terms or compare contribution across menus. |
+| Where should a capability live? | `product-boundary` | Trace who owns the record and approval across surfaces. |
+| How does unfamiliar work happen? | `domain-mapping` | Work back from whoever must accept the result. |
 
-When questions compete, check the fact most likely to reverse the next action. A complaint about a paywall might concern a broken checkout, a proposed price or a claim about who would pay. Use the requested result to choose. If a questionable number drives an investment, check it and carry the correction through to that investment. Avoid running the full toolkit.
+For competing priorities, test the premise most likely to reverse the choice. If the current deliverable is in doubt, start there. What could leave a success signal intact while the user fails? On an authorized copy, vary one realistic condition and compare the result with the original intent or source. Check whether the review itself could miss the same error.
 
-Inspect available artifacts or run authorized reversible checks. If a specialist is unavailable, use the starting move above and be clear about what you could verify. Give the judgment, decisive evidence or uncertainty and one next action with a result that would change the plan. A skill name or a list of options alone leaves the work unfinished. On follow-up, keep settled findings and switch focus when the pending decision changes.
+Bring in another skill only for an unresolved question that changes the action. Carry the finding into one recommendation. Give the decisive observation, what can wait and what would change your mind. When the evidence is enough to proceed, stop.

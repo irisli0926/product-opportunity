@@ -7,6 +7,12 @@ Product Thinking Skills is a set of **nine open-source skills for AI agents**. I
 
 [Install](#install) · [Try order #41](#try-order-41) · [Choose a skill](#choose-a-skill) · [中文](#中文)
 
+## Start with your question
+
+With the skills installed, open the project and ask **“Is this ready to ship?”** Include what the user needs to take away. For a proposed feature, try **“Is this worth a week?”** If your agent needs an explicit starting point, use [Product Thinking](skills/product-thinking/SKILL.md).
+
+Using this repository by link? Ask your agent to read [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) for a release check, or [Product Thinking](skills/product-thinking/SKILL.md) when priorities compete. The repository name also happens to be the ID of [Idea Evaluation](skills/product-opportunity/SKILL.md). Each skill works on its own.
+
 ## Install
 
 Install all nine skills with the [Skills CLI](https://www.skills.sh/docs).
@@ -130,7 +136,7 @@ So here’s my first experiment. A folder of Markdown files.
 
 Product Thinking Skills 是给独立开发者和小团队用的九个开源 Agent Skills。你可以带着一张工单、一段录屏，或者几行问卷数据，和 AI 一起判断先做什么、依据是什么、怎么验证。
 
-[安装后](#install)，如果还拿不准该用哪个，直接在 Codex 里试试这句。
+[安装后](#install)，在项目里直接问「这个版本可以上线了吗？」就可以开始。也可以把仓库链接和问题一起交给能读取仓库的 Agent。几个方向难以取舍时，在 Codex 里试试这句。
 
 ```text
 $product-thinking
