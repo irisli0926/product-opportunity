@@ -1,3 +1,5 @@
+![Product Thinking Skills](assets/order-41.png)
+
 # Product Thinking Skills
 
 Nine open-source skills for product reviews in Codex and other AI agents. Ask **“Is this ready to ship?”** and your agent can try a real user task, reproduce a failure and show you what to fix first.
@@ -72,8 +74,6 @@ No project handy? Try a fictional support ticket. See if your agent changes its 
 
 <details>
 <summary>Try the two-step address change exercise</summary>
-
-![Order 41 exercise. A parcel labeled Oak St heads toward the wrong address.](assets/order-41.png)
 
 Paste this into Codex.
 
