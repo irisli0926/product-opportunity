@@ -1,17 +1,47 @@
-# ![Product Thinking Skills](assets/order-41.png)
+# Product Thinking Skills
 
-**The app says Pine St. The shipping label says Oak St.**<br>
-You have one afternoon. Would you still redesign the address button?
+Nine open-source skills for product reviews in Codex and other AI agents. Ask **“Is this ready to ship?”** and your agent can try a real user task, reproduce a failure and show you what to fix first.
 
-Product Thinking Skills is a set of **nine open-source skills for AI agents**. If you build products solo or on a small team, use them to decide what to build, fix, or charge for. One messy support ticket is enough to start.
+[Install](#install) · [Try it](#try-a-product-review) · [All 9 skills](#choose-a-skill) · [中文](#中文)
 
-[Install](#install) · [Try order #41](#try-order-41) · [Choose a skill](#choose-a-skill) · [中文](#中文)
+## My drawing app reported 19/19. It missed the end of the line.
 
-## Start with your question
+I asked Codex to review my app using these skills. It drew a test line with a faint tip, imported it and compared the result with the original.
 
-With the skills installed, open the project and ask **“Is this ready to ship?”** Include what the user needs to take away. For a proposed feature, try **“Is this worth a week?”** If your agent needs an explicit starting point, use [Product Thinking](skills/product-thinking/SKILL.md).
+![In this redrawn example, the original line continues in light gray. The traced result stops early but reports 19/19.](assets/19-of-19.svg)
 
-Using this repository by link? Ask your agent to read [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) for a release check, or [Product Thinking](skills/product-thinking/SKILL.md) when priorities compete. The repository name also happens to be the ID of [Idea Evaluation](skills/product-opportunity/SKILL.md). Each skill works on its own.
+The app traced all 19 segments it detected. It never detected the faint tip. **Even “View original” cropped it out** because the app used the trace to decide how much of the drawing to show.
+
+I changed the app to show the full original and flag strokes it might have missed. Artists can preview those strokes and choose what to keep. That little drawing became a regression test.
+
+<details>
+<summary>How Codex found it and what the fix changed</summary>
+
+I used [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) and [Evidence Audit](skills/product-evidence-audit/SKILL.md) together. Codex compared the trace with the input it had created, then measured how much of the original the app actually showed.
+
+| On the same test drawing | Before | After |
+| --- | --- | --- |
+| Did the default trace include the faint end? | No | No |
+| Could the artist see the whole original? | No | Yes |
+| Did the app point out the omission? | No | Yes, with a preview to recover it |
+
+The diagram above illustrates a real review. In three later runs on the same build, none of the agents rediscovered the missing tip, including the one with these skills available.
+
+</details>
+
+## Try a product review
+
+After [installing](#install), open your project in Codex. Tell it what the user needs to do.
+
+```text
+Is this ready to ship? A customer needs
+to export a project today so a teammate
+can edit it tomorrow.
+```
+
+With a working copy, the agent can export the file, reopen it and try to change one thing. Can the teammate still edit the text? Did the layout survive? With only a screenshot or support ticket, the agent can suggest a test and tell you what remains unverified.
+
+To request the same two skills explicitly, use `$workflow-diagnosis` and `$product-evidence-audit`. If you're sharing this repository by link, tell your agent which product to review and ask it to use the [Product Journey Audit](skills/workflow-diagnosis/SKILL.md) instructions.
 
 ## Install
 
@@ -38,7 +68,14 @@ To install manually, copy the folders you want from [skills/](skills/) into your
 
 ## Try order #41
 
-Paste this fictional case into Codex. In another compatible agent, ask for Product Journey Audit by name.
+No project handy? Try a fictional support ticket. See if your agent changes its recommendation when the warehouse sends new evidence.
+
+<details>
+<summary>Try the two-step address change exercise</summary>
+
+![Order 41 exercise. A parcel labeled Oak St heads toward the wrong address.](assets/order-41.png)
+
+Paste this into Codex.
 
 ```text
 $workflow-diagnosis
@@ -82,10 +119,11 @@ For the retest, change only #41 on a test account. Reopen both orders and print 
 [Read the full case](cases/toolkit.md#3-product-journey-audit--changing-a-dispatch-address)
 
 </details>
+</details>
 
 ## Choose a skill
 
-If two problems are competing for the same afternoon, start with [**Product Thinking**](skills/product-thinking/SKILL.md). It picks a starting point and works through the decision with you.
+If you're weighing two priorities, start with [**Product Thinking**](skills/product-thinking/SKILL.md). It picks a starting point and works through the decision with you.
 
 ```text
 $product-thinking
@@ -96,7 +134,7 @@ We only have the totals. How much
 overlap can we count on?
 ```
 
-Have a specific question? Use the command under each skill’s name in Codex. The links go to the instructions.
+You can also use these skills to evaluate a feature idea, investigate a drop in retention or test a pricing change. Click a name to read the instructions, or use the command below it in Codex.
 
 | Skill | What’s on your mind? |
 | --- | --- |
@@ -126,29 +164,30 @@ Pick one of the [nine practice cases](cases/toolkit.md). Give your agent the req
 
 This started with my product research capstone and [a plan for a whole app](cases/workbench.md). Then I tried the idea on itself. How much of that app could someone get from the AI agent they already use?
 
-So here’s my first experiment. A folder of Markdown files.
+I put the review methods in Markdown files so other builders could try them in their own projects.
 
 [Open a real-use issue](https://github.com/irisli0926/product-opportunity/issues/new?template=real-use.yml) and tell me what you were about to do, what you did instead, and whether you’d use the skill again. “My usual prompt got me there faster” is useful feedback too. Issues are public, so leave out private details.
 
 ## 中文
 
-**订单地址改成了松树街，刚打出来的面单上却还是橡树街。** 如果今天只能改一处，你还会先把「修改地址」的按钮做得更显眼吗？
+Product Thinking Skills 是九个开源的 AI Agent 技能。独立开发者和小团队可以用它们让 Codex 实测用户能否完成任务，判断上线前先修什么，或评估新功能值不值得做。
 
-Product Thinking Skills 是给独立开发者和小团队用的九个开源 Agent Skills。你可以带着一张工单、一段录屏，或者几行问卷数据，和 AI 一起判断先做什么、依据是什么、怎么验证。
+### 明明显示 19/19，为什么还少了一截线？
 
-[安装后](#install)，在项目里直接问「这个版本可以上线了吗？」就可以开始。也可以把仓库链接和问题一起交给能读取仓库的 Agent。几个方向难以取舍时，在 Codex 里试试这句。
+我请 Codex 用这套技能检查一个绘图工具是否完整。它自己画了一条尾端很浅的线，导入后发现，工具识别出的 19 段线全描完了，浅色尾笔却压根没被算进去。更麻烦的是，点「查看原图」时，工具按识别结果裁图，用户连漏掉了什么都看不到。
+
+我据此改了核对界面。现在用户能看到完整原稿，预览可能漏掉的笔画，自己决定是否保留。这张测试图也进了回归测试。默认描线仍会漏掉那一截。上方是根据这次真实审查重绘的示意图。
+
+### 怎么用在自己的产品上？
+
+[安装后](#install)，打开项目，直接说出你要交付的结果。
 
 ```text
-$product-thinking
-我写了个脚本，自己用着挺顺手。
-两个朋友试过。一个得我帮忙改配置，
-另一个只用过一次，最近也没新项目。
-
-周末只剩一天，先接支付，
-还是再找个人从头试一遍？
+现在可以上线了吗？用户今天导出的项目，
+同事明天还要接着改。
 ```
 
-也可以直接[按问题选技能](#choose-a-skill)，或拿[第 41 号订单](#try-order-41)试两轮，看看新线索会不会让 AI 改主意。
+想指定案例里的两项技能，可以在问题前加上 `$workflow-diagnosis` 和 `$product-evidence-audit`。也可以[按问题选技能](#choose-a-skill)，或用[订单改址练习](#try-order-41)试一遍。
 
 ## License
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 314" width="1000" height="314" role="img" aria-labelledby="title desc">
+  <title id="title">The tracing tool missed the faint end of the line</title>
+  <desc id="desc">A redrawn example. On the left, a dark curve continues in light grey. On the right, the trace stops where the grey begins, despite a score of 19/19.</desc>
+  <rect width="1000" height="314" rx="16" fill="#ffdc5c"/>
+  <g fill="#fffdf6" stroke="#211f1b" stroke-width="3">
+    <rect x="18" y="18" width="473" height="278" rx="12"/>
+    <rect x="509" y="18" width="473" height="278" rx="12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#211f1b" font-size="34">
+    <text x="48" y="71">Original</text>
+    <text x="539" y="71">Traced result</text>
+    <rect x="809" y="31" width="151" height="54" rx="27" fill="#d5f4db"/>
+    <path d="m828 57 9 9 16-19" stroke="#116038" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" fill="none"/>
+    <text x="865" y="70" fill="#116038">19/19</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 225 C115 86 192 99 233 167 S298 243 326 160 C352 82 410 105 458 101" stroke="#a5a49f" stroke-width="5"/>
+    <g stroke="#211f1b" stroke-width="10">
+      <path d="M52 225 C115 86 192 99 233 167 S298 243 326 160"/>
+      <path d="M543 225 C606 86 683 99 724 167 S789 243 817 160"/>
+    </g>
+    <g stroke="#c13022" stroke-width="4.5">
+      <path d="M400 217 Q413 184 398 135 m-11 21 11-22 20 15"/>
+      <path d="M876 211 Q889 180 835 161 m12 20-13-21 24-6"/>
+    </g>
+  </g>
+  <g fill="#b1251a" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" text-anchor="middle">
+    <text x="385" y="263">Faint end</text>
+    <text x="876" y="263">Missing</text>
+  </g>
+</svg>
